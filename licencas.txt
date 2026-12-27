@@ -1,0 +1,188 @@
+# Licenças de terceiros
+## Efeitos sonoros (sfx/*.mp3)
+Recortes e misturas feitos a partir de gravações da 344 Audio, distribuídas pela Sonniss no pacote GDC 2026 Game Audio Bundle.
+Licença: uso comercial em jogos permitido, sem royalties e sem crédito obrigatório. Não é permitido vender ou distribuir os sons avulsos, nem usá-los para treinar inteligência artificial.
+
+Água e bichos: gravações em domínio público (CC0), baixadas do OpenGameArt.org. O crédito não é obrigatório; fica aqui como agradecimento.
+- sfx/queda.mp3 e sfx/rio.mp3: Park ambiences, de Thimras, e NHFEA: Sound, de Roars Games
+- sfx/motor.mp3: Rocket Engine, de theMinesAreShakin, com sopro de Park ambiences
+- sfx/efeitos.mp3 (136 sons curtos), lava, bomba e corte: recortados e misturados de
+  - 100 CC0 SFX, 100 CC0 SFX 2, 100 CC0 metal and wood SFX, 75 CC0 breaking / falling / hit SFX e 40 CC0 water / splash / slime SFX, de rubberduck
+  - Interface Sounds e 50 RPG sound effects, de Kenney (kenney.nl)
+  - 202 More Sound Effects e 87 Clickety Clips, de OwlishMedia
+  - Fantozzi's Footsteps (Grass/Sand & Stone), de Fantozzi
+  - Different steps on wood, stone, leaves, gravel and mud, de TinyWorlds (também em sfx/abertura.mp3)
+  - Swishes Sound Pack, de artisticdude; Bell dings/chimes, de PWL; Bubble Sound Effects, de BMacZero
+  - Shovel Sound, de themightyglider; Pop effect sounds, de trezegames; 3 Pop Sounds, de wubitog; Pop sounds, de EZduzziteh
+- sfx/nado0 a nado3, vau0 a vau2 e tibum: 40 CC0 water / splash / slime SFX, de rubberduck
+- sfx/gato: Cat Purr & Meow, de Kerzoven
+- sfx/cao: Dog sounds, de pauliuw, e Dog Grunt, de qubodup
+- sfx/pinguim e sfx/galinha: Penguin Sounds e Quail Sound, de AntumDeluge
+- sfx/focinho: Rabbit Eating, de Voltiment555
+- sfx/piado: Ambient Bird Sounds, de isaiah658
+
+Notas de harpa, violão de náilon e xilofone (dentro de sfx/efeitos.mp3 e sfx/abertura.mp3): amostras do projeto tonejs-instruments, de Nicholaus Brosowsky, licença Creative Commons Atribuição 3.0 (https://creativecommons.org/licenses/by/3.0/). Foram afinadas, misturadas e receberam eco.
+
+## three.js 0.170.0 (js/three.module.min.js)
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+## Trilha sonora: Komiku, também conhecido como Loyalty Freak Music (pasta mus/)
+Domínio público (CC0), baixada do OpenGameArt.org. O crédito não é obrigatório; fica aqui como agradecimento.
+As faixas foram convertidas para mp3 e tiveram o volume nivelado.
+- mus/estrada.mp3: The Road We Use to Travel When We Were Kids
+- mus/girassois.mp3: Champ de tournesol
+- mus/grama.mp3: De l'herbe sous les pieds
+- mus/barco.mp3: Barque sur le lac
+- mus/pontes.mp3: La ville aux ponts suspendus
+- mus/cidade.mp3: Le grand village
+- mus/vila.mp3: Village, 2018
+- mus/montanha.mp3: La montagne
+- mus/mata.mp3: Frozen Jungle
+- mus/deserto.mp3: Un désert
+- mus/vilanoite.mp3: Village, 2068
+- mus/amigos.mp3: Friends 2068
+- mus/fim.mp3: End of the Trip
+
+## pixel-worlds, de aimrdy (parte de js/sprites.js e as ideias de folhagem, raios de luz, contraluz, sombra de contato e quinas claras em js/shaders.js)
+https://github.com/aimrdy/pixel-worlds
+MIT License
+
+Copyright (c) 2026 aimrdy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Letras (pasta fontes/)
+- Grandstander: Copyright 2020 The Grandstander Project Authors (https://github.com/Etcetera-Type-Co/Grandstander)
+- Alegreya Sans: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
+- Mali: Copyright 2018 The Mali Project Authors (https://github.com/cadsondemak/Mali)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+## qrcode-generator 1.4.4 (site)
+The MIT License, Copyright (c) 2009 Kazuhiko Arase, https://github.com/kazuhikoarase/qrcode-generator

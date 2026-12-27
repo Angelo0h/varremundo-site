@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Varremundo</title>
+<meta name="claude:search" content="Site do jogo Varremundo: a pessoa varre a fumaça de um planeta com a vassoura, vê fotos do jogo, baixa a beta para Windows e apoia o desenvolvimento por Pix, com metas e recompensas. Página de divulgação de jogo, em pixel art e papel quadriculado.">
+<meta name="description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Baixe a beta grátis para Windows.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Varremundo">
+<meta property="og:description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Beta grátis para Windows."><meta property="og:image" content="img/capa.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0720">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="fontes/grandstander.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Páginas"><div>
+  <a class="marca" href="#topo"><img src="img/logo-linha.png" alt="Varremundo" width="368" height="64"></a>
+  <a href="#jogo"><img src="img/i-aspirador.png" alt="">O jogo</a>
+  <a href="#lugares"><img src="img/i-broto.png" alt="">Vereda</a>
+  <a href="#doar"><img src="img/i-moeda.png" alt="">Apoiar</a>
+  <a class="b" href="#baixar">Baixar</a>
+</div></nav>
+
+<header id="topo">
+  <div class="diz">
+    <h1><img src="img/logo.png" alt="Varremundo" width="203" height="99"></h1>
+    <p>Sua avó deixou uma nave velha, um aspirador e o endereço de um planeta abandonado há sessenta anos. Alguém tem que arrumar.</p>
+    <div class="acoes"><a class="b" href="#baixar">Baixar a beta para Windows</a><a class="b claro" href="#jogo">Ver o jogo</a></div>
+    <small>De graça. Feito por Ângelo Barreiros.</small>
+  </div>
+  <div class="planeta" id="planeta">
+    <img src="img/planeta-limpo.webp" alt="O planeta Vereda limpo, com rios, montanhas, mar e uma cidade" width="1200" height="1200">
+    <canvas id="sujo" width="900" height="900" aria-hidden="true"></canvas>
+    <img id="vassoura" src="img/i-vassoura.png" alt="" aria-hidden="true">
+    <p class="mao" id="dica">Pode varrer.</p>
+  </div>
+</header>
+
+<main>
+<section id="jogo" class="papel">
+  <div class="carta">
+    <div class="bilhete"><h2>Bilhete da Vó Lia</h2>
+      <p>Quando a gente foi embora de Vereda eu falei que alguém da família ia voltar para arrumar. Sobrou para você. A nave é velha mas é boa, só não força o trem de pouso. O aspirador está atrás da porta. Começa pelo quintal do sítio e depois vai abrindo para os vizinhos.</p></div>
+    <div class="fotos">
+      <figure><img loading="lazy" src="img/foto-danca.webp" alt="Foto antiga: duas pessoas dançando na rua" width="900" height="660"><figcaption>Duas pessoas dançando na rua, de madrugada, com o rádio em cima do capô.</figcaption></figure>
+      <figure><img loading="lazy" src="img/foto-galinhas.webp" alt="Foto antiga: um senhor com suas galinhas" width="900" height="660"><figcaption>Atrás está escrito: são onze, ele insiste em doze.</figcaption></figure>
+      <figure><img loading="lazy" src="img/foto-mudanca.webp" alt="Foto antiga: um carro com a mudança no teto" width="900" height="660"><figcaption>O cacto foi junto.</figcaption></figure>
+    </div>
+  </div>
+
+  <h2>Do primeiro saco de lixo ao planeta inteiro</h2>
+  <div class="troca" id="troca">
+    <img src="img/sitio-limpo.webp" alt="O mesmo sítio limpo, com rio, cachoeira, grama e gente" width="1600" height="900">
+    <img class="antes" src="img/sitio-sujo.webp" alt="O sítio da Vó Lia no começo, coberto de lixo, óleo e fumaça" width="1600" height="900">
+    <input type="range" id="corte" min="0" max="100" value="56" aria-label="Comparar o sítio sujo e limpo">
+    <i aria-hidden="true"></i><b class="e">Primeiro dia</b><b class="d">Muito lixo depois</b>
+  </div>
+  <div class="passos">
+    <p><img src="img/i-aspirador.png" alt=""><b>Você aspira.</b> Garrafa, pneu, mancha de óleo, entulho. O que sai do chão não volta mais.</p>
+    <p><img src="img/i-moeda.png" alt=""><b>Vende na nave.</b> Compra lavadora, maçarico, drones e mais de cem melhorias em uma árvore só.</p>
+    <p><img src="img/i-purificador.png" alt=""><b>Liga o ar do vizinho.</b> Cada purificador abre mais um pedaço do mapa, até fechar a volta no planeta.</p>
+    <p><img src="img/i-retrato.png" alt=""><b>E as pessoas voltam.</b> Com mala, cachorro, pedido de favor e lembrança de como era antes.</p>
+  </div>
+  <div class="telas">
+    <img loading="lazy" src="img/jogo-quintal.webp" alt="Jogando no sítio: aspirando uma caixa, com a tarefa do momento no alto da tela" width="1280" height="720">
+    <img loading="lazy" src="img/jogo-arvore.webp" alt="A árvore de habilidades, com aspirador, radar, drones e outros ramos" width="1280" height="720">
+    <img loading="lazy" src="img/jogo-mapa.webp" alt="O mapa de Vereda, com mar, estradas, serras e cidade" width="1280" height="720">
+  </div>
+  <p class="conta">São <b>150</b> áreas para limpar, <b>27</b> cavernas escondidas e <b>9</b> belezas naturais. Ele roda inteiro sem internet.</p>
+</section>
+
+<section id="lugares">
+  <h2>O que tem embaixo da sujeira</h2>
+  <p class="lead">Cada lugar destes começa coberto de fumaça. Quem lembra de como era é a Vó Lia.</p>
+  <div class="mural" id="mural"></div>
+</section>
+
+<section id="doar" class="papel">
+  <div class="abre"><div><h2>Ajude Vereda a crescer</h2>
+    <p class="lead">O Varremundo é o meu primeiro jogo, e ele é de graça. As doações pagam o que falta para ele crescer, e cada meta coloca uma coisa nova lá dentro, para todo mundo que joga.</p></div>
+    <img src="img/icone.png" alt="" width="52" height="52"></div>
+  <h3>As metas</h3>
+  <div id="metas"></div>
+  <h3>O que você recebe</h3>
+  <p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil, e quem não doa joga o mesmo jogo.</p>
+  <div id="niveis" role="group" aria-label="Valores de doação"></div>
+  
+</section>
+
+<section id="baixar">
+  <div class="caixa">
+    <img src="img/i-nave.png" alt="">
+    <h2>Baixar o Varremundo</h2>
+    <a class="b" id="baixa" href="#baixar">Baixar o instalador</a>
+    <p id="ficha"></p>
+  </div>
+  <div class="ajuda">
+    <h3>Se o Windows disser que protegeu o computador</h3>
+    <p>Esse aviso aparece em programas novos que ainda não têm um certificado pago, e este é um deles.</p>
+    <ol><li>Clique em <b>Mais informações</b>.</li><li>Clique em <b>Executar assim mesmo</b>.</li><li>Siga o instalador. Ele não pede senha de administrador.</li></ol>
+    <h3>É uma beta</h3>
+    <p>Dá para jogar do pouso até o final da história, mas vai ter coisa torta. O progresso fica salvo no seu PC e continua quando você atualizar.</p>
+  </div>
+  <div class="specs">
+    <h3>O que o seu PC precisa ter</h3>
+    <table>
+      <thead><tr><td></td><th scope="col">Mínimo</th><th scope="col">Recomendado</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Para jogar em</th><td>Qualidade Baixa, em HD</td><td>Qualidade Alta, em Full HD</td></tr>
+        <tr><th scope="row">Sistema</th><td>Windows 10 de 64 bits</td><td>Windows 11</td></tr>
+        <tr><th scope="row">Processador</th><td>Intel Core i5-8250U ou AMD Ryzen 5 2500U</td><td>Intel Core i5-10400 ou AMD Ryzen 5 3600</td></tr>
+        <tr><th scope="row">Memória</th><td>8 GB</td><td>16 GB</td></tr>
+        <tr><th scope="row">Placa de vídeo</th><td>GeForce GTX 750 Ti, Radeon RX 550 ou Intel Iris Xe</td><td>GeForce GTX 1650 ou Radeon RX 570, com 4 GB</td></tr>
+        <tr><th scope="row">Espaço em disco</th><td>400 MB</td><td>400 MB, de preferência em SSD</td></tr>
+        <tr><th scope="row">Controles</th><td>Teclado e mouse</td><td>Teclado e mouse</td></tr>
+      </tbody>
+    </table>
+    <p>São estimativas, feitas pelo peso das cenas mais cheias do jogo. A beta serve também para acertar esta lista.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo-linha.png" alt="Varremundo" width="368" height="64">
+  <p>Criado por <b>Ângelo Barreiros</b>. Valeu por passar aqui.</p>
+  <p>O código, os modelos 3D e os textos foram feitos com ajuda de inteligência artificial, com direção minha. Trilha sonora de Komiku, em domínio público. <a href="licencas.txt">Todos os créditos e licenças</a></p>
+</footer>
+<script src="config.js"></script><script src="qrcode.js"></script><script src="site.js"></script>
+</body>
+</html>
