@@ -2,7 +2,7 @@
 window.SITE = {
   versao: '0.18.1',
   // endereço do instalador. Vazio: o botão avisa que o arquivo ainda não foi ligado
-  instalador: 'https://github.com/Angelo0h/varremundo-site/releases/download/v0.18.1/Varremundo-0.18.1.exe',
+  instalador: '',
   tamanho: '140 MB',
 
   // Pix: use uma chave aleatória, criada só para isto. Vazia: a seção mostra que as doações ainda não abriram

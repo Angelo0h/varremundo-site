@@ -66,5 +66,5 @@ for (const a of document.querySelectorAll('[data-discord]')) { if (S.discord) a.
 
 // ---- baixar ----
 const win = /Windows/.test(navigator.userAgent), bx = $('#baixa'); $('#ficha').textContent = ['Versão ' + S.versao + ' beta', 'Windows 10 ou 11', S.tamanho].filter(Boolean).join(', ') + (win ? '.' : '. O jogo é só para Windows: guarde este endereço e abra no seu PC.');
-if (S.instalador) bx.href = S.instalador; else { bx.removeAttribute('href'); bx.textContent = 'Instalador em breve'; bx.style.cssText = 'background:#fff3cf;cursor:default'; }
+if (S.instalador) bx.href = S.instalador; else { bx.removeAttribute('href'); bx.textContent = 'Demo em breve'; bx.style.cssText = 'background:#fff3cf;cursor:default'; }
 }
