@@ -75,5 +75,3 @@ footer{background:var(--ink);color:#e6dcf5;padding:44px var(--lado) 54px;font-si
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
 
 .ajuda p+p{margin-top:12px}@media(max-width:640px){.flutua{right:12px;bottom:12px;height:52px;padding:0 9px;border-radius:17px}.flutua svg{width:26px;height:26px}}
-.filme{position:relative;max-width:1080px;margin:0 auto 96px;border:4px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--noite);aspect-ratio:16/9;box-shadow:0 8px 0 var(--ink)}.filme video{display:block;width:100%;height:100%;object-fit:cover}.filme button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:center}.filme svg{box-sizing:border-box;width:clamp(76px,10vw,124px);padding:22px 18px 22px 24px;background:var(--capa);border:4px solid var(--ink);border-radius:50%;fill:var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .15s}.filme button:hover svg{transform:scale(1.06)}.filme button[hidden]{display:none}
-@media(max-width:640px){.filme{margin-bottom:72px;border-radius:16px}.filme svg{padding:16px 12px 16px 17px}}
