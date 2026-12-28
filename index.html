@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Varremundo</title>
-<meta name="claude:search" content="Site do jogo Varremundo: a pessoa varre a fumaça de um planeta com a vassoura, vê fotos do jogo, baixa a beta para Windows e apoia o desenvolvimento por Pix, com metas e recompensas. Página de divulgação de jogo, em pixel art e papel quadriculado.">
-<meta name="description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Baixe a beta grátis para Windows.">
+<meta name="claude:search" content="Site do jogo Varremundo: a pessoa varre a fumaça de um planeta com a vassoura, vê fotos do jogo, baixa a demo para Windows e apoia o desenvolvimento por Pix, com metas e recompensas. Página de divulgação de jogo, em pixel art e papel quadriculado.">
+<meta name="description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Baixe a demo grátis para Windows.">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Varremundo">
-<meta property="og:description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Beta grátis para Windows."><meta property="og:url" content="https://varremundo.vercel.app/"><meta property="og:image" content="https://varremundo.vercel.app/img/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Um jogo sobre voltar para casa e varrer o planeta inteiro. Demo grátis para Windows."><meta property="og:url" content="https://varremundo.vercel.app/"><meta property="og:image" content="https://varremundo.vercel.app/img/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0720">
 <link rel="canonical" href="https://varremundo.vercel.app/">
 <link rel="icon" href="img/icone.png">
@@ -27,8 +27,8 @@
   <div class="diz">
     <h1><img src="img/logo.png" alt="Varremundo" width="812" height="396"></h1>
     <p>Sua avó deixou uma nave velha, um aspirador e o endereço de um planeta abandonado há sessenta anos. Alguém tem que arrumar.</p>
-    <div class="acoes"><a class="b" href="#baixar">Baixar para Windows</a><a class="b claro" href="#jogo">Ver o jogo</a></div>
-    <small>Beta de graça. Feito por Ângelo Barreiros.</small>
+    <div class="acoes"><a class="b" href="#baixar">Baixar a demo grátis</a><a class="b claro" href="#jogo">Ver o jogo</a></div>
+    <small>Para Windows. Feito por Ângelo Barreiros.</small>
   </div>
   <div class="planeta" id="planeta">
     <img class="base" src="img/planeta.webp" srcset="img/planeta-m.webp 1100w, img/planeta.webp 2048w" sizes="(max-width:900px) 100vw, 60vw" alt="O planeta Vereda limpo, com serras, rios, uma cidade, cerejeiras e neve" width="2048" height="2048" fetchpriority="high">
@@ -73,7 +73,7 @@
     <img loading="lazy" src="img/jogo-arvore.webp" alt="A árvore de habilidades, com aspirador, radar, drones e outros ramos" width="1920" height="1080">
     <img loading="lazy" src="img/jogo-mapa.webp" alt="O mapa de Vereda, com mar, estradas, serras e cidade" width="1920" height="1080">
   </div>
-  <p class="conta">São <b>150</b> áreas para limpar, <b>27</b> cavernas escondidas e <b>9</b> belezas naturais. Ele roda inteiro sem internet.</p>
+  <p class="conta">O jogo completo tem <b>150</b> áreas para limpar, <b>27</b> cavernas escondidas e <b>9</b> belezas naturais. Ele roda inteiro sem internet.</p>
 </section>
 
 <section id="lugares">
@@ -83,13 +83,13 @@
 </section>
 
 <section id="doar" class="papel">
-  <div class="abre"><div><h2>Ajude Vereda a crescer</h2>
-    <p class="lead">O Varremundo é o meu primeiro jogo, e a beta é de graça. Os apoios pagam o que falta para ele crescer, e cada meta coloca uma coisa nova lá dentro, para todo mundo que joga.</p></div>
+  <div class="abre"><div><h2>Ajude o Varremundo a chegar na Steam</h2>
+    <p class="lead">Este é o meu primeiro jogo. A demo é grátis, e o jogo completo vai custar R$ 14,99 no lançamento. Quem apoia com R$ 15 ou mais já garante a sua cópia. O dinheiro paga primeiro a entrada na Steam, e depois cada meta coloca uma coisa nova no jogo, para todo mundo.</p></div>
     <img class="festa" loading="lazy" src="img/r/festa.webp" alt="" width="330" height="640"><img class="cao" loading="lazy" src="img/r/caramelo.webp" alt="" width="330" height="420"></div>
   <h3>As metas</h3>
   <div id="metas"></div>
   <h3>O que você recebe</h3>
-  <p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil, e quem não apoia joga o mesmo jogo.</p>
+  <p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil. As roupas daqui não vão ser vendidas depois: o Varremundo não vai ter loja dentro dele.</p>
   <div id="niveis" role="group" aria-label="Valores de apoio"></div>
   
 </section>
@@ -97,7 +97,7 @@
 <section id="baixar">
   <div class="caixa">
     <img class="voa" loading="lazy" src="img/r/nave.webp" alt="" width="1000" height="930">
-    <h2>Baixar o Varremundo</h2>
+    <h2>Baixar a demo</h2>
     <a class="b" id="baixa" href="#baixar">Baixar o instalador</a>
     <p id="ficha"></p>
   </div>
@@ -105,8 +105,9 @@
     <h3>Se o Windows disser que protegeu o computador</h3>
     <p>Esse aviso aparece em programas novos que ainda não têm um certificado pago, e este é um deles.</p>
     <ol><li>Clique em <b>Mais informações</b>.</li><li>Clique em <b>Executar assim mesmo</b>.</li><li>Siga o instalador. Ele não pede senha de administrador.</li></ol>
-    <h3>É uma beta</h3>
-    <p>Dá para jogar do pouso até o final da história, mas vai ter coisa torta. Se algo quebrar, conte no <a data-discord>Discord</a>. O progresso fica salvo no seu PC e continua quando você atualizar.</p>
+    <h3>O que tem na demo</h3>
+    <p>As dez primeiras áreas de Vereda, com a cachoeira, o farol, três cavernas e a volta da Vó Lia. É grátis, não pede cadastro nem chave, e o que você limpar continua no jogo completo.</p>
+    <p>Ela ainda é uma beta, então vai ter coisa torta. Se algo quebrar, use o botão <b>Reportar bug</b>, nos Ajustes do jogo, ou conte no <a data-discord>Discord</a>. Quem joga agora ganha duas peças de roupa que não voltam mais.</p>
   </div>
   <div class="specs">
     <h3>O que o seu PC precisa ter</h3>
@@ -122,12 +123,13 @@
         <tr><th scope="row">Controles</th><td>Teclado e mouse</td><td>Teclado e mouse</td></tr>
       </tbody>
     </table>
-    <p>São estimativas, feitas pelo peso das cenas mais cheias do jogo. A beta serve também para acertar esta lista.</p>
+    <p>São estimativas, feitas pelo peso das cenas mais cheias do jogo. A demo serve também para acertar esta lista.</p>
   </div>
 </section>
 </main>
 
 <div class="turma" aria-hidden="true"><img loading="lazy" src="img/r/tonho.webp" alt="" class="g"><img loading="lazy" src="img/r/galinha.webp" alt="" class="p"><img loading="lazy" src="img/r/nina.webp" alt="" class="g"><img loading="lazy" src="img/r/capivara.webp" alt="" class="m"><img loading="lazy" src="img/r/beto.webp" alt="" class="g"><img loading="lazy" src="img/r/lulu.webp" alt="" class="k"><img loading="lazy" src="img/r/lia.webp" alt="" class="g"><img loading="lazy" src="img/r/caramelo.webp" alt="" class="m"><img loading="lazy" src="img/r/festa.webp" alt="" class="g"><img loading="lazy" src="img/r/gato.webp" alt="" class="p"><img loading="lazy" src="img/r/rita.webp" alt="" class="g"><img loading="lazy" src="img/r/tuca.webp" alt="" class="k"><img loading="lazy" src="img/r/ze.webp" alt="" class="g"><img loading="lazy" src="img/r/davi.webp" alt="" class="g"><img loading="lazy" src="img/r/ivo.webp" alt="" class="g"></div>
+<a class="flutua" data-discord target="_blank" rel="noopener" aria-label="Entrar no Discord do Varremundo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 2.9l-.6 1.2a18.3 18.3 0 0 0-5.5 0L8.7 2.9a19.7 19.7 0 0 0-4.9 1.5C.5 9-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2a13 13 0 0 1-1.9-.9l.4-.3a14.2 14.2 0 0 0 12.2 0l.4.3a12.3 12.3 0 0 1-1.9.9l1.300 2a19.8 19.8 0 0 0 6-3c.5-5.200-.8-9.700-3.600-13.700zM8 15.300c-1.200 0-2.200-1.100-2.200-2.400S6.800 10.500 8 10.500s2.200 1.100 2.200 2.400-1 2.400-2.200 2.400zm8 0c-1.200 0-2.200-1.100-2.200-2.400s1-2.400 2.200-2.400 2.200 1.100 2.200 2.400-1 2.400-2.200 2.400z"/></svg><span>Discord</span></a>
 <footer>
   <img src="img/logo-linha.png" alt="Varremundo" width="1472" height="256">
   <a class="b" data-discord>Entrar no Discord</a>
