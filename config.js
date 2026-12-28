@@ -16,12 +16,12 @@ window.SITE = {
   // quanto já entrou por fora do Mercado Pago (Pix direto). O que passa por ele é somado sozinho. Não entra data.
   arrecadado: 0,
   metas: [
-    { v: 650, i: 'icone', t: 'Página na Steam', x: 'A Steam cobra US$ 100 para publicar um jogo, e com imposto e câmbio dá perto disto. É a primeira conta porque é ela que coloca o Varremundo na loja.' },
-    { v: 1200, i: 'peixe', t: 'Pescaria', x: 'Varas, iscas e uma página de peixes no diário. O peixe da foto antiga, que crescia cada vez que contavam a história, ainda está em alguma lagoa.' },
-    { v: 2500, i: 'casa', t: 'Uma casa sua', x: 'Escolher uma casa vazia da vila, reformar e decorar com o que você achou no meio da sujeira.' },
-    { v: 5000, i: 'broto', t: 'Estações do ano', x: 'Vereda com outono, inverno, primavera e verão, e uma festa junina que junta todo mundo na praça.' },
-    { v: 10000, i: 'lua', t: 'A lua', x: 'Um segundo lugar para limpar: a lua que aparece no céu do jogo, com pouca gravidade e o lixo que as naves deixaram na saída.' },
-    { v: 15000, i: 'dupla', t: 'Mutirão a dois', x: 'Chamar um amigo para limpar Vereda com você pela internet. Dois jogadores, na versão da Steam.' },
+    { v: 650, i: 'icone', t: 'Página na Steam', x: 'A taxa de US$ 100, mais imposto, para colocar o Varremundo na loja.' },
+    { v: 1200, i: 'peixe', t: 'Pescaria', x: 'Varas, iscas e uma página de peixes no diário.' },
+    { v: 2500, i: 'casa', t: 'Uma casa sua', x: 'Uma casa vazia da vila para reformar e decorar do seu jeito.' },
+    { v: 5000, i: 'broto', t: 'Estações do ano', x: 'Outono, inverno, primavera, verão e uma festa junina na praça.' },
+    { v: 10000, i: 'lua', t: 'A lua', x: 'Um segundo lugar para limpar, com pouca gravidade.' },
+    { v: 15000, i: 'dupla', t: 'Mutirão a dois', x: 'Você e um amigo limpando Vereda pela internet, na versão da Steam.' },
   ],
   // os valores são os mesmos de js/apoio.js, no jogo. vagas: quantas existem, contando os níveis acima
   niveis: [
