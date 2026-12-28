@@ -64,6 +64,9 @@ window.brcode = brcode;
   lista.append(...S.niveis.map(n => { const b = faz('button', { type: 'button' }, ico(n.i), faz('em', { textContent: n.t }), faz('span', { textContent: real(n.v) })); b.dataset.v = n.v; b.addEventListener('click', () => { valor = n.v; mostra(); }); return b; })); mostra();
 }
 
+// ---- comunidade: sem convite em config.js, os botões somem e os textos viram texto comum ----
+for (const a of document.querySelectorAll('[data-discord]')) { if (S.discord) a.href = S.discord; else if (a.className) a.remove(); }
+
 // ---- baixar ----
 const win = /Windows/.test(navigator.userAgent), bx = $('#baixa'); $('#ficha').textContent = ['Versão ' + S.versao + ' beta', 'Windows 10 ou 11', S.tamanho].filter(Boolean).join(', ') + (win ? '.' : '. O jogo é só para Windows: guarde este endereço e abra no seu PC.');
 if (S.instalador) bx.href = S.instalador; else { bx.removeAttribute('href'); bx.textContent = 'Instalador em breve'; bx.style.cssText = 'background:#fff3cf;cursor:default'; }

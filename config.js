@@ -8,7 +8,7 @@ window.SITE = {
   // Pix: use uma chave aleatória, criada só para isto. Vazia: a seção mostra que as doações ainda não abriram
   pix: { chave: 'f2ac8631-5b4d-41fd-acf6-d42ff7d51d4c', nome: 'Angelo Barreiros', cidade: 'BRASIL' },
   // convite da comunidade no Discord. Vazio: o site diz que ela abre em breve
-  discord: '',
+  discord: 'https://discord.gg/9HHTVKS7M',
 
   // quanto já entrou, e o dia em que isso foi atualizado (dd/mm/aaaa)
   arrecadado: 0, atualizado: '',
