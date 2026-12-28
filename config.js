@@ -24,12 +24,12 @@ window.SITE = {
   ],
   // os valores são os mesmos de js/apoio.js, no jogo. vagas: quantas existem, contando os níveis acima
   niveis: [
-    { v: 10, i: 'vassoura', t: 'Vassoura', l: ['Seu nome nos créditos do jogo', 'Palha de ouro: um rastro que sai dos seus passos, para quando você tiver o jogo completo'] },
+    { v: 10, i: 'vassoura', peca: ['palha', 'Palha de ouro'], t: 'Vassoura', l: ['Seu nome nos créditos do jogo', 'Palha de ouro: uma trança de luz atrás dos seus passos, para quando você tiver o jogo completo'] },
     { v: 15, i: 'nave', t: 'Passagem', l: ['O jogo completo no dia do lançamento, baixado aqui no site', 'A chave da Steam também, se a meta da Steam for batida', 'Tudo da Vassoura'] },
-    { v: 30, i: 'uniforme', f: 'i-uniforme', t: 'Uniforme', l: ['O Uniforme do Mutirão, uma roupa que só quem apoiou antes do lançamento tem', 'Tudo da Passagem'] },
-    { v: 60, i: 'placa', f: 'n-placa', t: 'Placa', l: ['Uma placa com o seu nome no Sítio da Vó Lia, no seu jogo', 'O Estandarte do Mutirão, para levar nas costas', 'Tudo do Uniforme'] },
-    { v: 120, i: 'retrato', t: 'Álbum', l: ['Uma foto sua com quem você quiser (ou do seu bicho), refeita com os modelos do jogo e escondida em Vereda para todo mundo achar', 'Uma segunda cópia do jogo, para dar de presente', 'A Coroa de porcas', 'Tudo da Placa'], conversa: 'A foto' },
-    { v: 250, i: 'vizinha', f: 'n-zelador', t: 'Vizinhança', l: ['Um morador criado com você: aparência, nome e o que ele conta para quem passa', 'O Traje da Zeladoria, bordado a ouro', 'Tudo do Álbum'], vagas: 10, conversa: 'A foto e o morador' },
+    { v: 30, i: 'uniforme', peca: ['uniforme', 'Uniforme do Mutirão'], t: 'Uniforme', l: ['O Uniforme do Mutirão, de retalhos que acendem e chegam voando até você. Só quem apoiou antes do lançamento tem', 'Tudo da Passagem'] },
+    { v: 60, i: 'placa', peca: ['estandarte', 'Estandarte do Mutirão'], t: 'Placa', l: ['Uma placa com o seu nome no Sítio da Vó Lia, no seu jogo', 'O Estandarte do Mutirão, que você leva nas costas e balança com o vento', 'Tudo do Uniforme'] },
+    { v: 120, i: 'retrato', peca: ['coroa', 'Coroa de porcas'], t: 'Álbum', l: ['Uma foto sua com quem você quiser (ou do seu bicho), refeita com os modelos do jogo e escondida em Vereda para todo mundo achar', 'Uma segunda cópia do jogo, para dar de presente', 'A Coroa de porcas: elas giram no ar e soltam faísca em volta da sua cabeça', 'Tudo da Placa'], conversa: 'A foto' },
+    { v: 250, i: 'vizinha', peca: ['zelador', 'Traje da Zeladoria'], t: 'Vizinhança', l: ['Um morador criado com você: aparência, nome e o que ele conta para quem passa', 'O Traje da Zeladoria, com uma agulha de ouro que borda o chão quando você para', 'Tudo do Álbum'], vagas: 10, conversa: 'A foto e o morador' },
     { v: 500, i: 'gruta', t: 'Caverna', l: ['Uma caverna com um segredo pensado por você, para as pessoas acharem', 'Tudo da Vizinhança'], vagas: 5, conversa: 'A foto, o morador e a caverna' },
     { v: 1000, i: 'mapa', t: 'Lugar no mapa', l: ['Um lugar de Vereda com o nome que você escolher e uma lembrança contada pela Vó Lia', 'Tudo da Caverna'], vagas: 2, conversa: 'O lugar, a caverna, o morador e a foto' },
   ],
