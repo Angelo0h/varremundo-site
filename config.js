@@ -1,6 +1,6 @@
 // Tudo o que muda no site sem mexer no desenho dele. Valores em reais.
 window.SITE = {
-  versao: '0.19.0',
+  versao: '0.20.0',
   // endereço do instalador, se ele estiver em outro lugar. Vazio: o site procura sozinho nas Releases, em v(versão)/Instalar-Varremundo-(versão).exe
   instalador: '',
   tamanho: '128 MB',
@@ -13,15 +13,14 @@ window.SITE = {
   // quem responde pelo site e pelo jogo. O que estiver preenchido aparece no rodapé e nas páginas legais
   dono: { nome: 'Ângelo Barreiros', documento: '', endereco: '', email: '' },
 
-  // quanto já entrou por fora do Mercado Pago (Pix direto). O que passa por ele é somado sozinho. Não entra data.
-  arrecadado: 0,
+  // o total arrecadado vem do servidor (api/apoio.mjs)
   metas: [
     { v: 650, i: 'icone', t: 'Página na Steam', x: 'A taxa de US$ 100, mais imposto, para colocar o Varremundo na loja.' },
     { v: 1200, i: 'peixe', t: 'Pescaria', x: 'Varas, iscas e uma página de peixes no diário.' },
     { v: 2500, i: 'casa', t: 'Uma casa sua', x: 'Uma casa vazia da vila para reformar e decorar do seu jeito.' },
     { v: 5000, i: 'broto', t: 'Estações do ano', x: 'Outono, inverno, primavera, verão e uma festa junina na praça.' },
     { v: 10000, i: 'lua', t: 'A lua', x: 'Um segundo lugar para limpar, com pouca gravidade.' },
-    { v: 15000, i: 'dupla', t: 'Mutirão a dois', x: 'Você e um amigo limpando Vereda pela internet, na versão da Steam.' },
+    { v: 15000, secreta: true }, // o que ela traz vem do servidor, fechado, e só abre quando a meta anterior for alcançada (api/apoio.mjs)
   ],
   // os valores são os mesmos de js/apoio.js, no jogo. vagas: quantas existem, contando os níveis acima
   niveis: [

@@ -1,6 +1,6 @@
 // O site do Varremundo: o planeta que se varre, a comparação, as metas, o Pix e o botão de baixar. O que muda fica em config.js.
 {
-const S = window.SITE, $ = q => document.querySelector(q), real = v => 'R$\u00a0' + v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0 }), faz = (tag, o = {}, ...f) => { const e = Object.assign(document.createElement(tag), o); e.append(...f); return e; }, ico = n => faz('img', { src: n === 'icone' ? 'img/icone.png' : `img/r/i-${n}.webp`, alt: '' });
+const S = window.SITE, $ = q => document.querySelector(q), real = v => 'R$\u00a0' + v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0 }), faz = (tag, o = {}, ...f) => { const e = Object.assign(document.createElement(tag), o); e.append(...f); return e; }, ico = n => faz('img', { src: n === 'icone' ? 'img/icone.png' : n.startsWith('data:') ? n : `img/r/i-${n}.webp`, alt: '' });
 
 // ---- antes e depois ----
 $('#corte').addEventListener('input', e => $('#troca').style.setProperty('--c', e.target.value + '%'));
@@ -15,11 +15,18 @@ const LUGARES = [
 ];
 $('#mural').append(...LUGARES.map(([id, nome, diz]) => faz('figure', {}, faz('img', { src: `img/lugar-${id}.webp`, alt: nome, loading: 'lazy', width: 1920, height: 1080 }), faz('figcaption', {}, faz('h3', { textContent: nome }), faz('p', { textContent: `“${diz}”` })))));
 
-// ---- metas: o mesmo desenho da árvore de habilidades. O total vem do Mercado Pago quando o caixa está aberto ----
-const metas = A => { let prox = S.metas.findIndex(m => A < m.v); if (prox < 0) prox = S.metas.length; $('#saldo')?.remove();
-  $('#metas').replaceChildren(...S.metas.map((m, i) => { const seg = S.metas[i + 1], k = seg ? Math.max(0, Math.min(1, (A - m.v) / (seg.v - m.v))) : 0, tr = faz('div', { className: 'trilho' }, faz('i')); tr.style.setProperty('--k', k * 100 + '%'); return faz('div', { className: 'meta' + (A >= m.v ? ' ok' : i === prox ? ' agora' : '') }, tr, faz('div', { className: 'no' }, ico(m.i)), faz('strong', { textContent: real(m.v) + (A >= m.v ? ', conseguimos' : '') }), faz('h4', { textContent: m.t }), faz('p', { textContent: m.x })); }));
-  if (A > 0) $('#metas').after(faz('p', { id: 'saldo', textContent: `Até agora: ${real(A)}${prox < S.metas.length ? `. Faltam ${real(S.metas[prox].v - A)} para ${S.metas[prox].t}` : ''}.` })); };
-metas(S.arrecadado);
+// ---- metas: um caminho por Vereda, que fica limpo até onde o total chegou. O total vem do Mercado Pago; sem ele, o caminho aparece sem valores somados ----
+const PX = i => 7 + (i + 1) * 14.2, PY = x => 63 + 20 * ((x - 50) / 50) ** 2; let somado = null, segredo = null, vendo = -1;
+const vista = faz('div', { className: 'vista' }), ficha = faz('div', { className: 'ficha' }); $('#metas').append(vista, ficha); ficha.setAttribute('aria-live', 'polite');
+{ const curva = '<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 83Q50 43 100 83"/></svg>', limpo = faz('img', { src: 'img/caminho-limpo.webp', alt: '', loading: 'lazy', width: 2400, height: 780 }), sujo = faz('img', { className: 'sujo', src: 'img/caminho-sujo.webp', alt: '', loading: 'lazy', width: 2400, height: 780 }), t = faz('div', { className: 'trilha' }), f = faz('div', { className: 'trilha feita' }); t.innerHTML = f.innerHTML = curva; vista.append(limpo, sujo, t, f, faz('img', { className: 'eu', src: 'img/r/aspira.webp', alt: '', width: 581, height: 620 })); }
+const marcos = S.metas.map((m, i) => { const b = faz('button', { type: 'button', className: 'marco' }, faz('span', { className: 'no' }), faz('b', {}, faz('i', { textContent: 'R$\u00a0' }), m.v.toLocaleString('pt-BR'))); b.style.left = PX(i) + '%'; b.style.top = PY(PX(i)) + '%'; b.onclick = () => { vendo = i; metas(); }; vista.append(b); return b; });
+const metas = () => { const A = somado ?? 0, n = S.metas.length, prox = S.metas.findIndex(m => A < m.v), alvo = prox < 0 ? n - 1 : prox, de = prox > 0 ? S.metas[prox - 1].v : 0, k = prox < 0 ? 100 : PX(prox - 1) + 14.2 * (A - de) / (S.metas[prox].v - de); if (vendo < 0) vendo = alvo;
+  vista.style.setProperty('--k', k + '%'); vista.style.setProperty('--y', PY(k) + '%');
+  const lida = S.metas.map(m => m.secreta ? segredo ? { ...m, ...segredo, secreta: false } : { ...m, t: 'Meta secreta', x: `O que vem aqui só aparece quando a meta “${S.metas[S.metas.indexOf(m) - 1].t}” for alcançada.` } : m), figura = m => m.secreta ? '?' : ico(m.i);
+  marcos.forEach((b, i) => { const m = lida[i]; b.classList.toggle('ok', A >= m.v); b.classList.toggle('agora', i === prox); b.classList.toggle('segredo', !!m.secreta); b.setAttribute('aria-pressed', i === vendo); b.setAttribute('aria-label', `${m.t}, ${real(m.v)}`); b.firstChild.replaceChildren(figura(m)); });
+  const m = lida[vendo], falta = m.v - A, conta = faz('div', { className: 'soma' }); if (somado === null) conta.append(faz('strong', { textContent: real(m.v) }), faz('p', { textContent: 'somando todos os apoios' })); else { const barra = faz('div', { className: 'barra' }, faz('i')); barra.style.setProperty('--b', Math.min(100, A / m.v * 100) + '%'); conta.append(faz('strong', { textContent: falta > 0 ? `Faltam ${real(falta)}` : 'Conseguimos!' }), barra, faz('p', { textContent: falta > 0 ? `${real(A)} de ${real(m.v)}` + (vendo === prox && falta > 15 ? `. São ${Math.ceil(falta / 15).toLocaleString('pt-BR')} apoios de R$\u00a015.` : '') : `Total até agora: ${real(A)}` })); }
+  ficha.replaceChildren(faz('div', { className: 'figura' + (m.secreta ? ' segredo' : '') }, figura(m)), faz('div', { className: 'oque' }, faz('span', { className: 'selo', textContent: falta <= 0 ? 'Meta alcançada' : vendo === prox ? 'Próxima meta' : `Meta ${vendo + 1} de ${n}` }), faz('h4', { textContent: m.t }), faz('p', { textContent: m.x })), conta); };
+metas();
 
 // ---- Pix copia e cola: o código que o Banco Central define (BR Code), feito aqui mesmo, sem passar por ninguém ----
 const campo = (id, v) => id + String(v.length).padStart(2, '0') + v, ascii = (s, n) => s.normalize('NFD').replace(/[^\x20-\x7e]/g, '').slice(0, n);
@@ -59,7 +66,7 @@ window.brcode = brcode;
     const bt = faz('button', { className: 'b', type: 'button', textContent: 'Copiar o Pix' }); let cod = ''; lado.append(desenho, bt); copia(bt, () => cod, 'Copiar o Pix'); const refaz = () => { cod = brcode(valor, apoio.cod + ' ' + apoio.nome, apoio.cod); pinta(desenho, cod, valor); }; refaz(); nome.addEventListener('input', () => { apoio.nome = nome.value.trim(); lembra(); refaz(); }); bt.addEventListener('click', lembra);
     pe.append(faz('p', {}, 'Não precisa mandar comprovante. O seu código é ', faz('b', { className: 'cod', textContent: apoio.cod }), ' e ele já vai dentro do Pix. Anote: é com ele que as recompensas chegam até você.', n?.conversa ? ` ${n.conversa} a gente combina ` : '', n?.conversa ? discord() : '', n?.conversa ? '.' : ''), faz('p', {}, 'Ao apoiar, você concorda com as ', regras(), '. Menor de 18 anos só com autorização do responsável.'));
   };
-  const total = async () => { try { const r = await fetch('/api/apoio'); if (!r.ok || !/json/.test(r.headers.get('content-type'))) return; const j = await r.json(); if (j.vagas && typeof j.vagas === 'object') vagas = j.vagas; if (typeof j.total === 'number') metas(j.total + S.arrecadado); if (j.aberto && !aberto) { aberto = true; mostra(); retoma(); } } catch { /* sem caixa: continua o Pix direto */ } };
+  const total = async () => { try { const r = await fetch('/api/apoio'); if (!r.ok || !/json/.test(r.headers.get('content-type'))) return; const j = await r.json(); if (j.vagas && typeof j.vagas === 'object') vagas = j.vagas; if (typeof j.total === 'number') { somado = j.total; segredo = j.segredo || null; metas(); } if (j.aberto && !aberto) { aberto = true; mostra(); retoma(); } } catch { /* sem caixa: continua o Pix direto */ } };
   lista.append(...S.niveis.map(n => { const b = faz('button', { type: 'button' }, ico(n.i), faz('em', { textContent: n.t }), faz('span', { textContent: real(n.v) })); b.dataset.v = n.v; b.addEventListener('click', () => { valor = n.v; mostra(); }); return b; })); mostra(); guardadas(); total();
 }
 
