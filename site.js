@@ -2,6 +2,9 @@
 {
 const S = window.SITE, $ = q => document.querySelector(q), real = v => 'R$\u00a0' + v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0 }), faz = (tag, o = {}, ...f) => { const e = Object.assign(document.createElement(tag), o); e.append(...f); return e; }, ico = n => faz('img', { src: n === 'icone' ? 'img/icone.png' : `img/r/i-${n}.webp`, alt: '' });
 
+// ---- o vídeo: só baixa quando a pessoa aperta ----
+{ const f = $('#filme'), v = f.querySelector('video'), b = f.querySelector('button'); v.controls = false; b.addEventListener('click', () => { b.hidden = true; v.controls = true; v.volume = .7; v.play().catch(() => {}); v.focus(); }); v.addEventListener('ended', () => { v.controls = false; b.hidden = false; v.load(); }); }
+
 // ---- antes e depois ----
 $('#corte').addEventListener('input', e => $('#troca').style.setProperty('--c', e.target.value + '%'));
 
@@ -68,5 +71,6 @@ for (const a of document.querySelectorAll('[data-discord]')) { if (S.discord) a.
 
 // ---- baixar ----
 const win = /Windows/.test(navigator.userAgent), bx = $('#baixa'); $('#ficha').textContent = ['Demo ' + S.versao, 'Windows 10 ou 11', S.tamanho].filter(Boolean).join(', ') + (win ? '.' : '. O jogo é só para Windows: guarde este endereço e abra no seu PC.');
-if (S.instalador) bx.href = S.instalador; else { bx.removeAttribute('href'); bx.textContent = 'Demo em breve'; bx.style.cssText = 'background:#fff3cf;cursor:default'; }
+const liga = u => { bx.href = u; bx.textContent = 'Baixar o instalador'; bx.removeAttribute('style'); };
+if (S.instalador) liga(S.instalador); else { bx.removeAttribute('href'); bx.textContent = 'Demo em breve'; bx.style.cssText = 'background:#fff3cf;cursor:default'; fetch('/api/instalador?v=' + S.versao).then(r => r.json()).then(j => { if (j.pronto && /^https:\/\/github\.com\//.test(j.url)) liga(j.url); }).catch(() => {}); }
 }
