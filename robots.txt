@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /api/
+
+Sitemap: https://varremundo.angelobarreiros.com.br/sitemap.xml

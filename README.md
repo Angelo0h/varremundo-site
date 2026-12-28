@@ -1,5 +1,5 @@
 # Site do Varremundo
-Site do jogo Varremundo, de Ângelo Barreiros. Página estática, sem etapa de montagem: o Vercel serve os arquivos como estão.
+Site do jogo Varremundo, de Ângelo Barreiros: https://varremundo.angelobarreiros.com.br/. Página estática, sem etapa de montagem: o Vercel serve os arquivos como estão.
 
 - O que muda no dia a dia fica em `config.js`: versão, link do instalador, chave Pix, contato, metas e recompensas.
 - O instalador para Windows fica em Releases.
