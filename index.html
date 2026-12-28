@@ -16,31 +16,36 @@
 </head>
 <body>
 <nav aria-label="Páginas"><div>
-  <a class="marca" href="#topo"><img src="img/logo-linha.png" alt="Varremundo" width="368" height="64"></a>
-  <a href="#jogo"><img src="img/i-aspirador.png" alt="">O jogo</a>
-  <a href="#lugares"><img src="img/i-broto.png" alt="">Vereda</a>
-  <a href="#doar"><img src="img/i-moeda.png" alt="">Apoiar</a>
+  <a class="marca" href="#topo"><img src="img/logo-linha.png" alt="Varremundo" width="1472" height="256"></a>
+  <a href="#jogo"><img src="img/r/i-aspirador.webp" alt="">O jogo</a>
+  <a href="#lugares"><img src="img/r/i-broto.webp" alt="">Vereda</a>
+  <a href="#doar"><img src="img/r/i-moeda.webp" alt="">Apoiar</a>
   <a class="b" href="#baixar">Baixar</a>
 </div></nav>
 
 <header id="topo">
   <div class="diz">
-    <h1><img src="img/logo.png" alt="Varremundo" width="203" height="99"></h1>
+    <h1><img src="img/logo.png" alt="Varremundo" width="812" height="396"></h1>
     <p>Sua avó deixou uma nave velha, um aspirador e o endereço de um planeta abandonado há sessenta anos. Alguém tem que arrumar.</p>
     <div class="acoes"><a class="b" href="#baixar">Baixar a beta para Windows</a><a class="b claro" href="#jogo">Ver o jogo</a></div>
     <small>De graça. Feito por Ângelo Barreiros.</small>
   </div>
   <div class="planeta" id="planeta">
-    <img src="img/planeta-limpo.webp" alt="O planeta Vereda limpo, com rios, montanhas, mar e uma cidade" width="1200" height="1200">
-    <canvas id="sujo" width="900" height="900" aria-hidden="true"></canvas>
-    <img id="vassoura" src="img/i-vassoura.png" alt="" aria-hidden="true">
+    <img class="base" src="img/planeta.webp" srcset="img/planeta-m.webp 1100w, img/planeta.webp 2048w" sizes="(max-width:900px) 100vw, 60vw" alt="O planeta Vereda limpo, com serras, rios, uma cidade, cerejeiras e neve" width="2048" height="2048" fetchpriority="high">
+    <canvas id="globo" aria-hidden="true"></canvas>
+  </div>
+  <canvas id="ar" aria-hidden="true"></canvas>
+  <div class="planeta frente" aria-hidden="true">
+    <img id="eu" src="img/r/heroi.webp" alt="" width="720" height="672">
     <p class="mao" id="dica">Pode varrer.</p>
+    <p id="conta">Vereda limpa <b>0%</b></p>
   </div>
 </header>
 
 <main>
 <section id="jogo" class="papel">
   <div class="carta">
+    <img class="lia" loading="lazy" src="img/r/lia.webp" alt="Vó Lia, de poncho rosa e galocha amarela, acenando" width="400" height="820">
     <div class="bilhete"><h2>Bilhete da Vó Lia</h2>
       <p>Quando a gente foi embora de Vereda eu falei que alguém da família ia voltar para arrumar. Sobrou para você. A nave é velha mas é boa, só não força o trem de pouso. O aspirador está atrás da porta. Começa pelo quintal do sítio e depois vai abrindo para os vizinhos.</p></div>
     <div class="fotos">
@@ -52,21 +57,21 @@
 
   <h2>Do primeiro saco de lixo ao planeta inteiro</h2>
   <div class="troca" id="troca">
-    <img src="img/sitio-limpo.webp" alt="O mesmo sítio limpo, com rio, cachoeira, grama e gente" width="1600" height="900">
-    <img class="antes" src="img/sitio-sujo.webp" alt="O sítio da Vó Lia no começo, coberto de lixo, óleo e fumaça" width="1600" height="900">
+    <img src="img/sitio-limpo.webp" alt="O mesmo sítio limpo, com rio, cachoeira, grama e gente" width="2400" height="1350">
+    <img class="antes" src="img/sitio-sujo.webp" alt="O sítio da Vó Lia no começo, coberto de lixo, óleo e fumaça" width="2400" height="1350">
     <input type="range" id="corte" min="0" max="100" value="56" aria-label="Comparar o sítio sujo e limpo">
     <i aria-hidden="true"></i><b class="e">Primeiro dia</b><b class="d">Muito lixo depois</b>
   </div>
   <div class="passos">
-    <p><img src="img/i-aspirador.png" alt=""><b>Você aspira.</b> Garrafa, pneu, mancha de óleo, entulho. O que sai do chão não volta mais.</p>
-    <p><img src="img/i-moeda.png" alt=""><b>Vende na nave.</b> Compra lavadora, maçarico, drones e mais de cem melhorias em uma árvore só.</p>
-    <p><img src="img/i-purificador.png" alt=""><b>Liga o ar do vizinho.</b> Cada purificador abre mais um pedaço do mapa, até fechar a volta no planeta.</p>
-    <p><img src="img/i-retrato.png" alt=""><b>E as pessoas voltam.</b> Com mala, cachorro, pedido de favor e lembrança de como era antes.</p>
+    <div><span><img loading="lazy" src="img/r/aspira.webp" alt=""></span><p><b>Você aspira.</b> Garrafa, pneu, mancha de óleo, entulho. O que sai do chão não volta mais.</p></div>
+    <div><span><img loading="lazy" src="img/r/nave.webp" alt=""></span><p><b>Vende na nave.</b> Compra lavadora, maçarico, drones e mais de cem melhorias em uma árvore só.</p></div>
+    <div><span><img loading="lazy" src="img/r/purificador.webp" alt=""></span><p><b>Liga o ar do vizinho.</b> Cada purificador abre mais um pedaço do mapa, até fechar a volta no planeta.</p></div>
+    <div><span><img loading="lazy" src="img/r/van.webp" alt=""></span><p><b>E as pessoas voltam.</b> Com mala, cachorro, pedido de favor e lembrança de como era antes.</p></div>
   </div>
   <div class="telas">
-    <img loading="lazy" src="img/jogo-quintal.webp" alt="Jogando no sítio: aspirando uma caixa, com a tarefa do momento no alto da tela" width="1280" height="720">
-    <img loading="lazy" src="img/jogo-arvore.webp" alt="A árvore de habilidades, com aspirador, radar, drones e outros ramos" width="1280" height="720">
-    <img loading="lazy" src="img/jogo-mapa.webp" alt="O mapa de Vereda, com mar, estradas, serras e cidade" width="1280" height="720">
+    <img loading="lazy" src="img/jogo-quintal.webp" alt="Jogando no sítio: aspirando uma caixa, com a tarefa do momento no alto da tela" width="1920" height="1080">
+    <img loading="lazy" src="img/jogo-arvore.webp" alt="A árvore de habilidades, com aspirador, radar, drones e outros ramos" width="1920" height="1080">
+    <img loading="lazy" src="img/jogo-mapa.webp" alt="O mapa de Vereda, com mar, estradas, serras e cidade" width="1920" height="1080">
   </div>
   <p class="conta">São <b>150</b> áreas para limpar, <b>27</b> cavernas escondidas e <b>9</b> belezas naturais. Ele roda inteiro sem internet.</p>
 </section>
@@ -79,19 +84,19 @@
 
 <section id="doar" class="papel">
   <div class="abre"><div><h2>Ajude Vereda a crescer</h2>
-    <p class="lead">O Varremundo é o meu primeiro jogo, e ele é de graça. As doações pagam o que falta para ele crescer, e cada meta coloca uma coisa nova lá dentro, para todo mundo que joga.</p></div>
-    <img src="img/icone.png" alt="" width="52" height="52"></div>
+    <p class="lead">O Varremundo é o meu primeiro jogo, e ele é de graça. Os apoios pagam o que falta para ele crescer, e cada meta coloca uma coisa nova lá dentro, para todo mundo que joga.</p></div>
+    <img class="festa" loading="lazy" src="img/r/festa.webp" alt="" width="330" height="640"><img class="cao" loading="lazy" src="img/r/caramelo.webp" alt="" width="330" height="420"></div>
   <h3>As metas</h3>
   <div id="metas"></div>
   <h3>O que você recebe</h3>
-  <p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil, e quem não doa joga o mesmo jogo.</p>
-  <div id="niveis" role="group" aria-label="Valores de doação"></div>
+  <p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil, e quem não apoia joga o mesmo jogo.</p>
+  <div id="niveis" role="group" aria-label="Valores de apoio"></div>
   
 </section>
 
 <section id="baixar">
   <div class="caixa">
-    <img src="img/i-nave.png" alt="">
+    <img class="voa" loading="lazy" src="img/r/nave.webp" alt="" width="1000" height="930">
     <h2>Baixar o Varremundo</h2>
     <a class="b" id="baixa" href="#baixar">Baixar o instalador</a>
     <p id="ficha"></p>
@@ -122,12 +127,15 @@
 </section>
 </main>
 
+<div class="turma" aria-hidden="true"><img loading="lazy" src="img/r/tonho.webp" alt="" class="g"><img loading="lazy" src="img/r/galinha.webp" alt="" class="p"><img loading="lazy" src="img/r/nina.webp" alt="" class="g"><img loading="lazy" src="img/r/capivara.webp" alt="" class="m"><img loading="lazy" src="img/r/beto.webp" alt="" class="g"><img loading="lazy" src="img/r/lulu.webp" alt="" class="k"><img loading="lazy" src="img/r/lia.webp" alt="" class="g"><img loading="lazy" src="img/r/caramelo.webp" alt="" class="m"><img loading="lazy" src="img/r/festa.webp" alt="" class="g"><img loading="lazy" src="img/r/gato.webp" alt="" class="p"><img loading="lazy" src="img/r/rita.webp" alt="" class="g"><img loading="lazy" src="img/r/tuca.webp" alt="" class="k"><img loading="lazy" src="img/r/ze.webp" alt="" class="g"><img loading="lazy" src="img/r/davi.webp" alt="" class="g"><img loading="lazy" src="img/r/ivo.webp" alt="" class="g"></div>
 <footer>
-  <img src="img/logo-linha.png" alt="Varremundo" width="368" height="64">
+  <img src="img/logo-linha.png" alt="Varremundo" width="1472" height="256">
   <a class="b" data-discord>Entrar no Discord</a>
   <p>Criado por <b>Ângelo Barreiros</b>. Valeu por passar aqui.</p>
   <p>O código, os modelos 3D e os textos foram feitos com ajuda de inteligência artificial, com direção minha. Trilha sonora de Komiku, em domínio público. <a href="licencas.txt">Todos os créditos e licenças</a></p>
+  <ul class="legal"><li><a href="termos.html">Termos de uso</a></li><li><a href="privacidade.html">Privacidade e cookies</a></li><li><a href="apoio.html">Regras do apoio e reembolso</a></li></ul>
+  <p class="quem" id="quem"></p>
 </footer>
-<script src="config.js"></script><script src="qrcode.js"></script><script src="site.js"></script>
+<script src="config.js"></script><script src="qrcode.js"></script><script src="planeta.js"></script><script src="site.js"></script><script src="aviso.js"></script>
 </body>
 </html>

@@ -10,8 +10,11 @@ window.SITE = {
   // convite da comunidade no Discord. Vazio: o site diz que ela abre em breve
   discord: 'https://discord.gg/3SPE2SkrBS',
 
-  // quanto já entrou, e o dia em que isso foi atualizado (dd/mm/aaaa)
-  arrecadado: 0, atualizado: '',
+  // quem responde pelo site e pelo jogo. O que estiver preenchido aparece no rodapé e nas páginas legais
+  dono: { nome: 'Ângelo Barreiros', documento: '', endereco: '', email: '' },
+
+  // quanto já entrou por fora do Mercado Pago (Pix direto). O que passa por ele é somado sozinho. Não entra data.
+  arrecadado: 0,
   metas: [
     { v: 300, i: 'peixe', t: 'Pescaria', x: 'Varas, iscas e uma página de peixes no diário. O peixe da foto antiga, que crescia cada vez que contavam a história, ainda está em alguma lagoa.' },
     { v: 800, i: 'icone', t: 'Página na Steam', x: 'A Steam cobra US$ 100 para publicar um jogo. Com isso pago vêm conquistas, save na nuvem e atualização automática.' },
@@ -21,9 +24,9 @@ window.SITE = {
   ],
   niveis: [
     { v: 10, i: 'vassoura', t: 'Vassoura', l: ['Seu nome nos créditos do jogo'] },
-    { v: 25, i: 'cabide', t: 'Uniforme', l: ['Seu nome nos créditos do jogo', 'O uniforme do mutirão, uma roupa que só quem apoiou a beta tem'] },
+    { v: 25, i: 'uniforme', t: 'Uniforme', l: ['Seu nome nos créditos do jogo', 'O uniforme do mutirão, uma roupa que só quem apoiou a beta tem'] },
     { v: 50, i: 'placa', t: 'Placa', l: ['Tudo do Uniforme', 'Seu nome escrito em uma placa de estrada de Vereda'] },
     { v: 100, i: 'retrato', t: 'Álbum', l: ['Tudo da Placa', 'Uma foto sua com quem você quiser (ou seu bicho), refeita com os modelos do jogo e escondida para alguém achar'], conversa: 'A foto' },
-    { v: 250, i: 'r_corpo_f', t: 'Vizinhança', l: ['Tudo do Álbum', 'Um morador criado com você: aparência, nome e o que ele conta para quem passa'], max: 'São 10 vagas', conversa: 'A foto e o morador' },
+    { v: 250, i: 'vizinha', t: 'Vizinhança', l: ['Tudo do Álbum', 'Um morador criado com você: aparência, nome e o que ele conta para quem passa'], max: 'São 10 vagas', conversa: 'A foto e o morador' },
   ],
 };
