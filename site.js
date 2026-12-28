@@ -2,6 +2,9 @@
 {
 const S = window.SITE, $ = q => document.querySelector(q), real = v => 'R$\u00a0' + v.toLocaleString('pt-BR', { minimumFractionDigits: v % 1 ? 2 : 0 }), faz = (tag, o = {}, ...f) => { const e = Object.assign(document.createElement(tag), o); e.append(...f); return e; }, ico = n => faz('img', { src: n === 'icone' ? 'img/icone.png' : n.startsWith('data:') ? n : `img/r/i-${n}.webp`, alt: '' });
 
+// ---- o vídeo: só baixa quando a pessoa aperta ----
+{ const f = $('#filme'), v = f.querySelector('video'), b = f.querySelector('button'); v.controls = false; b.addEventListener('click', () => { b.hidden = true; v.controls = true; v.volume = .7; v.play().catch(() => {}); v.focus(); }); v.addEventListener('ended', () => { v.controls = false; b.hidden = false; v.load(); }); }
+
 // ---- antes e depois ----
 $('#corte').addEventListener('input', e => $('#troca').style.setProperty('--c', e.target.value + '%'));
 
