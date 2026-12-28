@@ -21,6 +21,7 @@ window.SITE = {
     { v: 2500, i: 'casa', t: 'Uma casa sua', x: 'Escolher uma casa vazia da vila, reformar e decorar com o que você achou no meio da sujeira.' },
     { v: 5000, i: 'broto', t: 'Estações do ano', x: 'Vereda com outono, inverno, primavera e verão, e uma festa junina que junta todo mundo na praça.' },
     { v: 10000, i: 'lua', t: 'A lua', x: 'Um segundo lugar para limpar: a lua que aparece no céu do jogo, com pouca gravidade e o lixo que as naves deixaram na saída.' },
+    { v: 15000, i: 'dupla', t: 'Mutirão a dois', x: 'Chamar um amigo para limpar Vereda com você pela internet. Dois jogadores, na versão da Steam.' },
   ],
   // os valores são os mesmos de js/apoio.js, no jogo. vagas: quantas existem, contando os níveis acima
   niveis: [
