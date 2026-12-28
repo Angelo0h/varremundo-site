@@ -1,6 +1,6 @@
 // Tudo o que muda no site sem mexer no desenho dele. Valores em reais.
 window.SITE = {
-  versao: '0.20.1',
+  versao: '0.20.2',
   // endereço do instalador, se ele estiver em outro lugar. Vazio: o site procura sozinho nas Releases, em v(versão)/Instalar-Varremundo-(versão).exe
   instalador: '',
   tamanho: '128 MB',
