@@ -1,0 +1,74 @@
+ATUALIZAR O VARREMUNDO NO ITCH.IO (0.26.0)
+Faça depois de criar a Release no GitHub e testar o jogo no seu Windows.
+Abra a página do jogo e clique em Edit game.
+
+---------------- 1. ARQUIVO ----------------
+
+Uploads: suba o mesmo Instalar-Varremundo-0.26.0.exe da Release, marque Windows e apague o arquivo antigo.
+  Nunca envie um arquivo que tenha COMPLETO no nome.
+
+---------------- 2. DESCRIÇÃO (apague a antiga e copie tudo) ----------------
+
+Sua avó deixou uma nave velha, um aspirador e o endereço de um planeta abandonado há sessenta anos. Alguém tem que arrumar.
+
+Varremundo é um jogo incremental de limpeza, em 3D. Você aspira o lixo do quintal, vende na nave, melhora o equipamento e abre o próximo pedaço do mapa. A sujeira é dura e quadriculada. Onde você limpa, tudo vira pintura: o rio volta a correr, as árvores crescem e as pessoas voltam para casa.
+
+O que tem na demo
+- As 15 primeiras áreas de Vereda, da cachoeira ao Cânion do Sussurro
+- Quatro cavernas
+- Doze missões, como pegar as galinhas que fugiram
+- A volta da Vó Lia
+- 19 penteados e roupas para achar
+- Modo câmera, para posar com os bichos
+
+É grátis, funciona sem internet e não pede cadastro. O que você limpar continua no jogo completo.
+
+O jogo completo está em desenvolvimento e vai ter 150 áreas e 27 cavernas. O trailer é dele e ainda mostra o visual antigo.
+
+Se o Windows disser que protegeu o computador
+Pela Microsoft Store o aviso não aparece: https://apps.microsoft.com/detail/9PNBPPCWWFHQ
+Aqui, o jogo ainda não tem um certificado pago, por isso o aviso aparece. Clique em "Mais informações" e em "Executar assim mesmo".
+
+Achou um problema?
+Use o botão Reportar bug, nos Ajustes do jogo, ou conte aqui nos comentários.
+
+Sobre o uso de IA
+Este é o meu primeiro jogo. O código, os modelos 3D e os textos foram feitos com ajuda de inteligência artificial, com direção minha. A trilha é de Komiku, em domínio público, e quase todos os efeitos vêm de gravações.
+
+Site: https://varremundo.angelobarreiros.com.br/
+Discord: https://discord.gg/3SPE2SkrBS
+
+In English
+Your grandma left you an old spaceship, a vacuum cleaner and the address of a planet nobody has lived on for sixty years. Varremundo is a cozy incremental cleaning game: vacuum the trash, upgrade your gear and watch rivers, trees and neighbors come back. This free Windows demo has the first 15 areas, 12 quests, 4 caves and a photo mode. The game is only in Brazilian Portuguese for now.
+
+---------------- 3. IMAGENS (pasta imagens) ----------------
+
+Cover image: capa.png
+Screenshots: apague as antigas e ponha nesta ordem:
+  sitio-ficando-limpo.gif, depois as oito, de 1 a 8
+A faixa do topo continua a mesma.
+Clique em Save.
+
+---------------- 4. DEVLOG (Devlog > New post) ----------------
+
+O itch mostra os posts para quem segue o jogo e na lista de novidades do site.
+
+Tipo: Major update or launch
+Title: A demo cresceu: 15 áreas e um visual novo
+
+Texto:
+
+A demo do Varremundo foi de 10 para 15 áreas, e o jogo inteiro mudou de cara.
+
+Agora a sujeira é em pixel, dura e quadriculada, e tudo o que você limpa vira pintura. Dá para ver a diferença andando: de um lado da vassourada é cinza, do outro tem capim, flor e rio.
+
+O que entrou
+- Cinco áreas: Mata da Sucata, Fábrica da Coruja, Morro da Neblina, Pico da Semente e Cânion do Sussurro
+- Uma caverna nova, no Pico da Semente
+- Doze missões, de pegar galinha a soltar pipa
+- Rosto novo para todo mundo e 19 penteados
+- Modo câmera, em que dá para abraçar a capivara
+
+Se você já jogou, é só instalar por cima. O seu progresso continua.
+
+Achou algo quebrado? Conte aqui ou use o Reportar bug, nos Ajustes do jogo.
