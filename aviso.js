@@ -8,7 +8,7 @@ const q = document.querySelector('#quem'); if (q && linhas.length > 1) q.textCon
 // o número muda quando a privacidade muda, para o aviso aparecer de novo
 let viu = false; try { viu = localStorage.getItem('varremundo-aviso') === '2'; } catch { viu = true; }
 if (!viu && !document.body.classList.contains('lei')) {
-  const b = cria('button', { type: 'button', className: 'b', textContent: 'Entendi' }), a = cria('aside', { id: 'aviso' }, cria('img', { src: 'img/r/gato.webp', alt: '' }), cria('p', {}, cria('b', { textContent: 'Aqui não tem cookie. ' }), 'O site conta as visitas sem saber quem é você, e só guarda no seu navegador que você leu isto e, se você apoiar, a sua chave.'), cria('div', {}, b, cria('a', { href: 'privacidade.html', textContent: 'Ver os detalhes' })));
+  const b = cria('button', { type: 'button', className: 'b', textContent: 'Entendi' }), a = cria('aside', { id: 'aviso' }, cria('img', { src: 'img/r/gato.webp?v=026', alt: '' }), cria('p', {}, cria('b', { textContent: 'Aqui não tem cookie. ' }), 'O site conta as visitas sem saber quem é você, e só guarda no seu navegador que você leu isto e, se você apoiar, a sua chave.'), cria('div', {}, b, cria('a', { href: 'privacidade.html', textContent: 'Ver os detalhes' })));
   a.setAttribute('aria-label', 'Aviso sobre cookies'); b.addEventListener('click', () => { try { localStorage.setItem('varremundo-aviso', '2'); } catch { /* aparece de novo na próxima visita */ } a.remove(); }); const abre = () => { if (scrollY > innerHeight * .5) { removeEventListener('scroll', abre); document.body.append(a); } }; addEventListener('scroll', abre, { passive: true }); abre(); // só depois da abertura, para não cobrir o planeta
 }
 }
