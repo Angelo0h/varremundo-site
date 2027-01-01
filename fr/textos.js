@@ -132,5 +132,8 @@ window.LINGUA = {
 "O site conta as visitas sem saber quem é você, e só guarda no seu navegador que você leu isto e, se você apoiar, a sua chave.": "Le site compte les visites sans savoir qui tu es. Il ne garde dans ton navigateur que le fait que tu as lu ceci et, si tu soutiens le jeu, ta clé.",
 "Ver os detalhes": "Voir les détails (en portugais)",
 "Aviso sobre cookies": "Avis sur les cookies",
-"Responsável: {0}.": "Responsable : {0}."
+"Responsável: {0}.": "Responsable : {0}.",
+"Muitos pedidos seguidos. Espere alguns minutos e tente de novo.": "Trop de demandes à la suite. Attends quelques minutes et réessaie.",
+"Vai trocar de aparelho? Guarde este link: ele mostra a chave em qualquer navegador. Não mande para ninguém. ": "Tu changes d'appareil ? Garde ce lien : il affiche la clé dans n'importe quel navigateur. Ne l'envoie à personne. ",
+"Copiar o link da chave": "Copier le lien de la clé"
 };

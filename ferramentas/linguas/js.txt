@@ -663,3 +663,18 @@ Responsible: {0}.
 Responsable: {0}.
 Responsable : {0}.
 Verantwortlich: {0}.
+#=Muitos pedidos seguidos. Espere alguns minutos e tente de novo.
+Too many requests in a row. Wait a few minutes and try again.
+Demasiados pedidos seguidos. Espera unos minutos e intenta otra vez.
+Trop de demandes à la suite. Attends quelques minutes et réessaie.
+Zu viele Anfragen hintereinander. Warte ein paar Minuten und versuch es noch mal.
+#=Vai trocar de aparelho? Guarde este link: ele mostra a chave em qualquer navegador. Não mande para ninguém. 
+Switching devices? Save this link: it shows the key in any browser. Don't send it to anyone. 
+¿Vas a cambiar de aparato? Guarda este enlace: muestra la clave en cualquier navegador. No se lo mandes a nadie. 
+Tu changes d'appareil ? Garde ce lien : il affiche la clé dans n'importe quel navigateur. Ne l'envoie à personne. 
+Wechselst du das Gerät? Heb diesen Link auf: Er zeigt den Schlüssel in jedem Browser. Schick ihn niemandem. 
+#=Copiar o link da chave
+Copy the key link
+Copiar el enlace de la clave
+Copier le lien de la clé
+Schlüssel-Link kopieren
