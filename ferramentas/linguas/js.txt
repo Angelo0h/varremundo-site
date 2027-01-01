@@ -1,0 +1,665 @@
+#=Cachoeira do Véu
+Veil Falls
+Cascada del Velo
+Cascade du Voile
+Schleierfall
+#=O rio do sítio nasce lá em cima, do degelo, e desce por aqui. Trouxe sua mãe no colo para ouvir o barulho. Ela dormiu.
+The homestead's river is born up there, from the meltwater, and comes down through here. I carried your mother here to listen to the sound. She slept.
+El río de la finca nace allá arriba, del deshielo, y baja por aquí. Traje a tu madre en brazos para que oyera el ruido. Se durmió.
+La rivière de la ferme naît là-haut, de la fonte des glaces, et descend par ici. J'ai amené ta mère dans mes bras pour écouter le bruit. Elle s'est endormie.
+Der Fluss vom Hof entspringt da oben aus dem Schmelzwasser und kommt hier herunter. Ich habe deine Mutter auf dem Arm hergetragen, damit sie das Rauschen hört. Sie ist eingeschlafen.
+#=Mãe da Mata
+Mother of the Forest
+Madre del Bosque
+Mère de la Forêt
+Mutter des Waldes
+#=Precisa de onze crianças de mão dada para dar a volta no tronco. A gente contava toda vez, para ver se ela tinha crescido.
+It takes eleven children holding hands to go around the trunk. We counted every time, to see if it had grown.
+Hacen falta once niños tomados de la mano para dar la vuelta al tronco. Contábamos cada vez, para ver si había crecido.
+Il faut onze enfants main dans la main pour faire le tour du tronc. On comptait à chaque fois, pour voir s'il avait grossi.
+Elf Kinder, Hand in Hand, braucht es einmal um den Stamm. Wir haben jedes Mal nachgezählt, ob er gewachsen ist.
+#=Vale das Cerejeiras
+Cherry Tree Valley
+Valle de los Cerezos
+Vallée des Cerisiers
+Kirschbaumtal
+#=A flor durava uma semana por ano. A fábrica dava folga, porque ninguém ia trabalhar mesmo.
+The blossoms lasted one week a year. The factory gave everyone the week off, since nobody was going to work anyway.
+La flor duraba una semana al año. La fábrica daba el día libre, porque igual nadie iba a trabajar.
+Les fleurs duraient une semaine par an. L'usine donnait congé, puisque de toute façon personne n'allait travailler.
+Die Blüte dauerte eine Woche im Jahr. Die Fabrik gab dann frei, weil sowieso keiner zur Arbeit kam.
+#=Termas do Céu
+Sky Springs
+Termas del Cielo
+Thermes du Ciel
+Himmelsthermen
+#=A piscina de cima é a mais quente, começa pela de baixo. Eu passava a tarde aqui e voltava com os dedos enrugados.
+The top pool is the hottest, so start with the bottom one. I'd spend the afternoon here and go home with wrinkled fingers.
+La piscina de arriba es la más caliente, empieza por la de abajo. Yo pasaba la tarde aquí y volvía con los dedos arrugados.
+Le bassin du haut est le plus chaud, commence par celui du bas. Je passais l'après-midi ici et je rentrais les doigts tout fripés.
+Das oberste Becken ist das heißeste, fang unten an. Ich war den ganzen Nachmittag hier und kam mit schrumpeligen Fingern nach Hause.
+#=Cânion das Mil Cores
+Thousand Colors Canyon
+Cañón de los Mil Colores
+Canyon aux Mille Couleurs
+Schlucht der tausend Farben
+#=A faixa vermelha é barro de rio e a branca é concha. Já teve mar aqui em cima.
+The red stripe is river clay and the white one is shells. There was once a sea up here.
+La franja roja es barro de río y la blanca es concha. Aquí arriba ya hubo mar.
+La bande rouge, c'est de l'argile de rivière, et la blanche, des coquillages. Il y avait la mer ici.
+Der rote Streifen ist Flusslehm und der weiße sind Muscheln. Hier oben war mal Meer.
+#=“{0}”
+“{0}”
+“{0}”
+« {0} »
+„{0}“
+#=Meta secreta
+Secret goal
+Meta secreta
+Objectif secret
+Geheimes Ziel
+#=O que vem aqui só aparece quando a meta “{0}” for alcançada.
+What goes here only shows up once the goal “{0}” is reached.
+Lo que viene aquí solo aparece cuando se alcance la meta “{0}”.
+Ce qui vient ici n'apparaît qu'une fois l'objectif « {0} » atteint.
+Was hier kommt, zeigt sich erst, wenn das Ziel „{0}“ erreicht ist.
+#=somando todos os apoios
+adding up all the support
+sumando todos los apoyos
+tous les soutiens réunis
+alles zusammengerechnet
+#=Faltam {0}
+{0} to go
+Faltan {0}
+Encore {0}
+Noch {0}
+#=Conseguimos!
+We did it!
+¡Lo logramos!
+On a réussi !
+Geschafft!
+#={0} de {1}
+{0} of {1}
+{0} de {1}
+{0} sur {1}
+{0} von {1}
+#=. São {0} apoios de {1}.
+. That's {0} people chipping in {1}.
+. Son {0} apoyos de {1}.
+. Ça fait {0} soutiens de {1}.
+. Das sind {0} Beiträge von {1}.
+#=Total até agora: {0}
+Total so far: {0}
+Total hasta ahora: {0}
+Total jusqu'ici : {0}
+Bisher insgesamt: {0}
+#=Meta alcançada
+Goal reached
+Meta alcanzada
+Objectif atteint
+Ziel erreicht
+#=Próxima meta
+Next goal
+Próxima meta
+Prochain objectif
+Nächstes Ziel
+#=Meta {0} de {1}
+Goal {0} of {1}
+Meta {0} de {1}
+Objectif {0} sur {1}
+Ziel {0} von {1}
+#=Página na Steam
+Steam page
+Página en Steam
+Page Steam
+Steam-Seite
+#=A taxa de US$ 100, mais imposto, para colocar o Varremundo na loja.
+The US$ 100 fee, plus tax, to put Varremundo on the store.
+La tarifa de US$ 100, más impuestos, para poner Varremundo en la tienda.
+Les frais de 100 $ US, plus les taxes, pour mettre Varremundo sur la boutique.
+Die Gebühr von 100 US-Dollar plus Steuern, damit Varremundo in den Store kommt.
+#=Pescaria
+Fishing
+Pesca
+Pêche
+Angeln
+#=Varas, iscas e uma página de peixes no diário.
+Rods, bait and a fish page in the journal.
+Cañas, carnadas y una página de peces en el diario.
+Des cannes, des appâts et une page de poissons dans le journal.
+Angeln, Köder und eine Fischseite im Tagebuch.
+#=Uma casa sua
+A house of your own
+Una casa tuya
+Une maison à toi
+Ein eigenes Haus
+#=Uma casa vazia da vila para reformar e decorar do seu jeito.
+An empty house in the village to fix up and decorate your way.
+Una casa vacía del pueblo para arreglar y decorar a tu manera.
+Une maison vide du village à retaper et à décorer à ta façon.
+Ein leeres Haus im Dorf, das du herrichtest und einrichtest, wie du willst.
+#=Estações do ano
+Seasons
+Estaciones del año
+Les saisons
+Jahreszeiten
+#=Outono, inverno, primavera, verão e uma festa junina na praça.
+Autumn, winter, spring, summer and a Brazilian June festival in the square.
+Otoño, invierno, primavera, verano y una fiesta de junio brasileña en la plaza.
+Automne, hiver, printemps, été et une fête de juin à la brésilienne sur la place.
+Herbst, Winter, Frühling, Sommer und ein brasilianisches Junifest auf dem Platz.
+#=A lua
+The moon
+La luna
+La lune
+Der Mond
+#=Um segundo lugar para limpar, com pouca gravidade.
+A second place to clean, with low gravity.
+Un segundo lugar para limpiar, con poca gravedad.
+Un deuxième endroit à nettoyer, avec peu de gravité.
+Ein zweiter Ort zum Putzen, mit wenig Schwerkraft.
+#=Vassoura
+Broom
+Escoba
+Balai
+Besen
+#=Seu nome nos créditos do jogo
+Your name in the game's credits
+Tu nombre en los créditos del juego
+Ton nom dans les crédits du jeu
+Dein Name in den Credits
+#=Palha de ouro
+Golden straw
+Paja de oro
+Paille d'or
+Goldenes Stroh
+#=Palha de ouro: uma trança de luz atrás dos seus passos, para quando você tiver o jogo completo
+Golden straw: a braid of light behind your steps, for when you have the full game
+Paja de oro: una trenza de luz detrás de tus pasos, para cuando tengas el juego completo
+Paille d'or : une tresse de lumière derrière tes pas, pour quand tu auras le jeu complet
+Goldenes Stroh: ein geflochtenes Licht hinter deinen Schritten, sobald du das volle Spiel hast
+#=Passagem
+Ticket
+Pasaje
+Billet
+Ticket
+#=O jogo completo no dia do lançamento, baixado aqui no site
+The full game on launch day, downloaded right here
+El juego completo el día del lanzamiento, descargado aquí en el sitio
+Le jeu complet le jour de la sortie, à télécharger ici
+Das volle Spiel am Tag der Veröffentlichung, zum Herunterladen hier auf der Seite
+#=A chave da Steam também, se a meta da Steam for batida
+The Steam key too, if the Steam goal is reached
+La clave de Steam también, si se alcanza la meta de Steam
+La clé Steam aussi, si l'objectif Steam est atteint
+Auch der Steam-Key, falls das Steam-Ziel erreicht wird
+#=Tudo da Vassoura
+Everything in Broom
+Todo lo de Escoba
+Tout ce qu'il y a dans Balai
+Alles aus Besen
+#=Uniforme
+Uniform
+Uniforme
+Uniforme
+Uniform
+#=Uniforme do Mutirão
+Community Cleanup uniform
+Uniforme de la Gran Limpieza
+Uniforme du Grand Ménage
+Uniform vom Großputz
+#=O Uniforme do Mutirão, de retalhos que acendem e chegam voando até você. Só quem apoiou antes do lançamento tem
+The Community Cleanup uniform, made of patches that light up and come flying to you. Only for those who supported before launch
+El Uniforme de la Gran Limpieza, de retazos que se encienden y llegan volando hasta ti. Solo lo tiene quien apoyó antes del lanzamiento
+L'Uniforme du Grand Ménage, en morceaux de tissu qui s'allument et volent jusqu'à toi. Réservé aux soutiens d'avant la sortie
+Die Uniform vom Großputz, aus Flicken, die aufleuchten und dir zufliegen. Nur für alle, die vor dem Start unterstützt haben
+#=Tudo da Passagem
+Everything in Ticket
+Todo lo de Pasaje
+Tout ce qu'il y a dans Billet
+Alles aus Ticket
+#=Placa
+Sign
+Cartel
+Panneau
+Schild
+#=Estandarte do Mutirão
+Community Cleanup banner
+Estandarte de la Gran Limpieza
+Étendard du Grand Ménage
+Banner vom Großputz
+#=Uma placa com o seu nome no Sítio da Vó Lia, no seu jogo
+A sign with your name at Grandma Lia's Homestead, in your game
+Un cartel con tu nombre en la Finca de la abuela Lia, en tu juego
+Un panneau à ton nom à la Ferme de Mamie Lia, dans ta partie
+Ein Schild mit deinem Namen auf Oma Lias Hof, in deinem Spiel
+#=O Estandarte do Mutirão, que você leva nas costas e balança com o vento
+The Community Cleanup banner, worn on your back and swaying in the wind
+El Estandarte de la Gran Limpieza, que llevas en la espalda y se mece con el viento
+L'Étendard du Grand Ménage, que tu portes sur le dos et qui flotte au vent
+Das Banner vom Großputz, das du auf dem Rücken trägst und das im Wind weht
+#=Tudo do Uniforme
+Everything in Uniform
+Todo lo de Uniforme
+Tout ce qu'il y a dans Uniforme
+Alles aus Uniform
+#=Álbum
+Album
+Álbum
+Album
+Album
+#=Coroa de porcas
+Crown of nuts and bolts
+Corona de tuercas
+Couronne d'écrous
+Krone aus Muttern
+#=Uma foto sua com quem você quiser (ou do seu bicho), refeita com os modelos do jogo e escondida em Vereda para todo mundo achar
+A photo of you with anyone you like (or of your pet), remade with the game's models and hidden in Vereda for everyone to find
+Una foto tuya con quien quieras (o de tu mascota), rehecha con los modelos del juego y escondida en Vereda para que todos la encuentren
+Une photo de toi avec qui tu veux (ou de ton animal), refaite avec les modèles du jeu et cachée dans Vereda pour que tout le monde la trouve
+Ein Foto von dir und wem du willst (oder von deinem Tier), nachgebaut mit den Modellen des Spiels und in Vereda versteckt, damit alle es finden können
+#=Uma segunda cópia do jogo, para dar de presente
+A second copy of the game, to give as a gift
+Una segunda copia del juego, para regalar
+Une deuxième copie du jeu, à offrir
+Eine zweite Kopie des Spiels zum Verschenken
+#=A Coroa de porcas: elas giram no ar e soltam faísca em volta da sua cabeça
+The Crown of nuts and bolts: they spin in the air and throw sparks around your head
+La Corona de tuercas: giran en el aire y sueltan chispas alrededor de tu cabeza
+La Couronne d'écrous : ils tournent en l'air et font des étincelles autour de ta tête
+Die Krone aus Muttern: Sie schweben um deinen Kopf und sprühen Funken
+#=Tudo da Placa
+Everything in Sign
+Todo lo de Cartel
+Tout ce qu'il y a dans Panneau
+Alles aus Schild
+#=A foto
+The photo
+La foto
+La photo
+Das Foto
+#=Vizinhança
+Neighborhood
+Vecindario
+Voisinage
+Nachbarn
+#=Traje da Zeladoria
+Caretaker's suit
+Traje de la Conserjería
+Tenue de la Conciergerie
+Hausmeister-Anzug
+#=Um morador criado com você: aparência, nome e o que ele conta para quem passa
+A resident created with you: looks, name and what they tell people passing by
+Un habitante creado contigo: apariencia, nombre y lo que le cuenta a quien pasa
+Un habitant créé avec toi : son allure, son nom et ce qu'il raconte aux passants
+Jemand für das Dorf, mit dir zusammen erfunden: Aussehen, Name und was die Figur so erzählt
+#=O Traje da Zeladoria, com uma agulha de ouro que borda o chão quando você para
+The Caretaker's suit, with a golden needle that embroiders the ground when you stop
+El Traje de la Conserjería, con una aguja de oro que borda el suelo cuando te detienes
+La Tenue de la Conciergerie, avec une aiguille d'or qui brode le sol quand tu t'arrêtes
+Der Hausmeister-Anzug, mit einer goldenen Nadel, die den Boden bestickt, wenn du stehen bleibst
+#=Tudo do Álbum
+Everything in Album
+Todo lo de Álbum
+Tout ce qu'il y a dans Album
+Alles aus Album
+#=A foto e o morador
+The photo and the resident
+La foto y el habitante
+La photo et l'habitant
+Das Foto und die Figur
+#=Caverna
+Cave
+Cueva
+Grotte
+Höhle
+#=Uma caverna com um segredo pensado por você, para as pessoas acharem
+A cave with a secret you came up with, for people to find
+Una cueva con un secreto pensado por ti, para que la gente lo encuentre
+Une grotte avec un secret imaginé par toi, à faire découvrir
+Eine Höhle mit einem Geheimnis, das du dir ausdenkst, zum Entdecken für alle
+#=Tudo da Vizinhança
+Everything in Neighborhood
+Todo lo de Vecindario
+Tout ce qu'il y a dans Voisinage
+Alles aus Nachbarn
+#=A foto, o morador e a caverna
+The photo, the resident and the cave
+La foto, el habitante y la cueva
+La photo, l'habitant et la grotte
+Das Foto, die Figur und die Höhle
+#=Lugar no mapa
+Place on the map
+Lugar en el mapa
+Lieu sur la carte
+Ort auf der Karte
+#=Um lugar de Vereda com o nome que você escolher e uma lembrança contada pela Vó Lia
+A place in Vereda with the name you choose and a memory told by Grandma Lia
+Un lugar de Vereda con el nombre que elijas y un recuerdo contado por la abuela Lia
+Un lieu de Vereda avec le nom de ton choix et un souvenir raconté par Mamie Lia
+Ein Ort in Vereda mit einem Namen deiner Wahl und einer Erinnerung, erzählt von Oma Lia
+#=Tudo da Caverna
+Everything in Cave
+Todo lo de Cueva
+Tout ce qu'il y a dans Grotte
+Alles aus Höhle
+#=O lugar, a caverna, o morador e a foto
+The place, the cave, the resident and the photo
+El lugar, la cueva, el habitante y la foto
+Le lieu, la grotte, l'habitant et la photo
+Den Ort, die Höhle, die Figur und das Foto
+#=Copiado
+Copied
+Copiado
+Copié
+Kopiert
+#=QR Code do Pix de {0}
+Pix QR code for {0}
+Código QR de Pix por {0}
+QR code Pix de {0}
+Pix-QR-Code über {0}
+#=no Discord
+on Discord
+en Discord
+sur Discord
+auf Discord
+#=no Discord, que abre em breve
+on Discord, which opens soon
+en Discord, que abre pronto
+sur Discord, qui ouvre bientôt
+auf Discord, das bald öffnet
+#=regras do apoio
+support rules (in Portuguese)
+reglas de apoyo (en portugués)
+règles de soutien (en portugais)
+Regeln für Unterstützung (auf Portugiesisch)
+#=Copiar a chave
+Copy the key
+Copiar la clave
+Copier la clé
+Schlüssel kopieren
+#=Guardar em arquivo
+Save to a file
+Guardar en un archivo
+Enregistrer dans un fichier
+In Datei speichern
+#=Chave de apoio do Varremundo
+Varremundo support key
+Clave de apoyo de Varremundo
+Clé de soutien de Varremundo
+Varremundo-Unterstützungsschlüssel
+#=Nível: {0}, {1}
+Level: {0}, {1}
+Nivel: {0}, {1}
+Niveau : {0}, {1}
+Stufe: {0}, {1}
+#=Apoio
+Support
+Apoyo
+Soutien
+Unterstützung
+#=Suas chaves
+Your keys
+Tus claves
+Tes clés
+Deine Schlüssel
+#=Sua chave
+Your key
+Tu clave
+Ta clé
+Dein Schlüssel
+#=O que você já recebeu fica guardado neste navegador.
+What you've received is kept in this browser.
+Lo que ya recibiste queda guardado en este navegador.
+Ce que tu as déjà reçu est gardé dans ce navigateur.
+Was du schon bekommen hast, bleibt in diesem Browser gespeichert.
+#=Chegou. Valeu, {0}!
+It's here. Thank you, {0}!
+Llegó. ¡Gracias, {0}!
+C'est arrivé. Merci, {0} !
+Angekommen. Danke, {0}!
+#=Chegou. Valeu!
+It's here. Thank you!
+Llegó. ¡Gracias!
+C'est arrivé. Merci !
+Angekommen. Danke!
+#=Esta é a sua chave. Guarde bem: é com ela que você recebe o jogo completo e as recompensas no lançamento. A demo não precisa dela.
+This is your key. Keep it safe: it's how you get the full game and the rewards at launch. The demo doesn't need it.
+Esta es tu clave. Guárdala bien: con ella recibes el juego completo y las recompensas en el lanzamiento. La demo no la necesita.
+Voici ta clé. Garde-la bien : c'est avec elle que tu reçois le jeu complet et les récompenses à la sortie. La démo n'en a pas besoin.
+Das ist dein Schlüssel. Heb ihn gut auf: Damit bekommst du zum Start das volle Spiel und die Belohnungen. Die Demo braucht ihn nicht.
+#=Esta é a sua chave. Guarde bem: é ela que abre as recompensas no jogo completo. A demo não precisa dela.
+This is your key. Keep it safe: it opens the rewards in the full game. The demo doesn't need it.
+Esta es tu clave. Guárdala bien: es la que abre las recompensas en el juego completo. La demo no la necesita.
+Voici ta clé. Garde-la bien : c'est elle qui ouvre les récompenses dans le jeu complet. La démo n'en a pas besoin.
+Das ist dein Schlüssel. Heb ihn gut auf: Er öffnet die Belohnungen im vollen Spiel. Die Demo braucht ihn nicht.
+#=Esta é a sua chave de apoio, de lembrança. Ela não vence.
+This is your support key, as a keepsake. It never expires.
+Esta es tu clave de apoyo, de recuerdo. No vence.
+Voici ta clé de soutien, en souvenir. Elle n'expire pas.
+Das ist dein Unterstützungsschlüssel, als Andenken. Er läuft nicht ab.
+#={0} a gente combina 
+{0}: we'll sort it out together 
+{0}: lo acordamos 
+{0} : on s'arrange ensemble 
+{0}: Das besprechen wir 
+#=Este Pix venceu. Se você já pagou, mande o comprovante 
+This Pix code has expired. If you already paid, send the receipt 
+Este Pix venció. Si ya pagaste, manda el comprobante 
+Ce code Pix a expiré. Si tu as déjà payé, envoie le reçu 
+Dieser Pix-Code ist abgelaufen. Falls du schon bezahlt hast, schick den Beleg 
+#= que a gente resolve. 
+ and we'll sort it out. 
+ y lo resolvemos. 
+ et on règle ça. 
+, dann klären wir das. 
+#=Gerar outro
+Make another
+Generar otro
+En générer un autre
+Neuen erzeugen
+#=Ajuda do mesmo jeito. As recompensas começam em {0}.
+It helps all the same. Rewards start at {0}.
+Ayuda igual. Las recompensas empiezan en {0}.
+Ça aide tout autant. Les récompenses commencent à {0}.
+Hilft genauso. Belohnungen gibt es ab {0}.
+#=As vagas deste nível acabaram.
+This level is full.
+Ya no quedan lugares en este nivel.
+Il n'y a plus de place à ce niveau.
+Auf dieser Stufe ist alles vergeben.
+#=São {0} vagas.
+There are {0} spots.
+Son {0} lugares.
+Il y a {0} places.
+Es gibt {0} Plätze.
+#=Restam {0} de {1} vagas.
+{0} of {1} spots left.
+Quedan {0} de {1} lugares.
+Il reste {0} places sur {1}.
+Noch {0} von {1} Plätzen frei.
+#=Resta {0} de {1} vagas.
+{0} of {1} spots left.
+Queda {0} de {1} lugares.
+Il reste {0} place sur {1}.
+Noch {0} von {1} Plätzen frei.
+#={0}, em movimento no jogo
+{0}, moving in the game
+{0}, en movimiento en el juego
+{0}, en mouvement dans le jeu
+{0}, in Bewegung im Spiel
+#=O apoio abre em breve. 
+Support opens soon. 
+El apoyo abre pronto. 
+Le soutien ouvre bientôt. 
+Unterstützen geht bald. 
+#=Por enquanto, jogar a demo e contar o que você achou já ajuda muito.
+For now, playing the demo and telling me what you think already helps a lot.
+Por ahora, jugar la demo y contar qué te pareció ya ayuda mucho.
+En attendant, jouer à la démo et dire ce que tu en as pensé aide déjà beaucoup.
+Bis dahin hilft es schon sehr, die Demo zu spielen und zu erzählen, wie du sie findest.
+#=Dá para escolher outro nível da lista.
+You can pick another level from the list.
+Puedes elegir otro nivel de la lista.
+Tu peux choisir un autre niveau dans la liste.
+Du kannst eine andere Stufe aus der Liste wählen.
+#=Pode ser apelido
+A nickname is fine
+Puede ser un apodo
+Un pseudo, ça va aussi
+Spitzname geht auch
+#=Como você assina:
+How you sign:
+Cómo firmas:
+Ta signature :
+Dein Name:
+#=Outro valor: R$
+Another amount: R$
+Otro monto: R$
+Autre montant : R$
+Anderer Betrag: R$
+#=Opcional
+Optional
+Opcional
+Facultatif
+Freiwillig
+#=Gerar o Pix
+Get the Pix code
+Generar el Pix
+Générer le code Pix
+Pix-Code erzeugen
+#=E-mail para o recibo:
+Email for the receipt:
+Correo para el recibo:
+E-mail pour le reçu :
+E-Mail für den Beleg:
+#=Tenho 18 anos ou mais, ou a autorização de quem é responsável por mim, e li as 
+I'm 18 or older, or have permission from my parent or guardian, and I've read the 
+Tengo 18 años o más, o la autorización de quien es responsable de mí, y leí las 
+J'ai 18 ans ou plus, ou l'autorisation de la personne responsable de moi, et j'ai lu les 
+Ich bin mindestens 18 oder habe die Erlaubnis meiner Erziehungsberechtigten und habe Folgendes gelesen: 
+#=O pagamento é feito pelo Mercado Pago. Assim que ele cai, a sua chave aparece aqui, sem comprovante e sem espera.
+Payment goes through Mercado Pago. As soon as it clears, your key shows up here, no receipt and no waiting.
+El pago se hace por Mercado Pago. Apenas se acredita, tu clave aparece aquí, sin comprobante y sin espera.
+Le paiement passe par Mercado Pago. Dès qu'il arrive, ta clé s'affiche ici, sans reçu et sans attente.
+Die Zahlung läuft über Mercado Pago. Sobald sie eingeht, erscheint hier dein Schlüssel, ohne Beleg und ohne Warten.
+#=Marque que você leu as regras do apoio.
+Check the box saying you've read the support rules.
+Marca que leíste las reglas de apoyo.
+Coche la case pour dire que tu as lu les règles de soutien.
+Bestätige, dass du die Regeln gelesen hast.
+#=Confira o e-mail, ou deixe em branco.
+Check the email, or leave it blank.
+Revisa el correo, o déjalo en blanco.
+Vérifie l'e-mail, ou laisse vide.
+Prüf die E-Mail-Adresse oder lass das Feld leer.
+#=Gerando
+One moment
+Generando
+Un instant
+Moment
+#=Copiar o Pix
+Copy the Pix code
+Copiar el Pix
+Copier le code Pix
+Pix-Code kopieren
+#=Esperando o Pix de {0}. O código vale por uma hora. Se fechar a página, volte neste mesmo navegador que a chave aparece.
+Waiting for the {0} Pix. The code is good for one hour. If you close the page, come back in this same browser and the key will show up.
+Esperando el Pix de {0}. El código vale por una hora. Si cierras la página, vuelve en este mismo navegador y la clave aparece.
+En attente du Pix de {0}. Le code est valable une heure. Si tu fermes la page, reviens avec ce même navigateur et la clé s'affichera.
+Warte auf den Pix über {0}. Der Code gilt eine Stunde. Wenn du die Seite schließt, komm mit demselben Browser zurück, dann erscheint der Schlüssel.
+#=Já paguei, conferir agora
+I've paid, check now
+Ya pagué, revisar ahora
+J'ai payé, vérifier maintenant
+Schon bezahlt, jetzt prüfen
+#=Conferindo
+Checking
+Revisando
+Vérification
+Wird geprüft
+#=Ainda não caiu. Conferir de novo
+Not there yet. Check again
+Todavía no llegó. Revisar otra vez
+Pas encore arrivé. Vérifier à nouveau
+Noch nicht da. Noch mal prüfen
+#=O Mercado Pago não respondeu agora. Tente de novo em um minuto.
+Mercado Pago didn't answer. Try again in a minute.
+Mercado Pago no respondió. Intenta otra vez en un minuto.
+Mercado Pago n'a pas répondu. Réessaie dans une minute.
+Mercado Pago hat nicht geantwortet. Versuch es in einer Minute noch mal.
+#=Não precisa mandar comprovante. O seu código é 
+No need to send a receipt. Your code is 
+No hace falta mandar comprobante. Tu código es 
+Pas besoin d'envoyer de reçu. Ton code est 
+Du musst keinen Beleg schicken. Dein Code ist 
+#= e ele já vai dentro do Pix. Anote: é com ele que as recompensas chegam até você.
+ and it's already inside the Pix. Write it down: it's how the rewards reach you.
+ y ya va dentro del Pix. Anótalo: con él te llegan las recompensas.
+ et il est déjà dans le Pix. Note-le : c'est avec lui que les récompenses arrivent jusqu'à toi.
+ und steckt schon im Pix. Schreib ihn auf: Über ihn kommen die Belohnungen zu dir.
+#=Ao apoiar, você concorda com as 
+By supporting, you agree to the 
+Al apoyar, aceptas las 
+En soutenant, tu acceptes les 
+Mit deiner Unterstützung stimmst du Folgendem zu: 
+#=. Menor de 18 anos só com autorização do responsável.
+. Under 18 only with permission from a parent or guardian.
+. Menores de 18 años solo con autorización del responsable.
+. Moins de 18 ans : seulement avec l'accord d'une personne responsable.
+. Unter 18 nur mit Erlaubnis der Erziehungsberechtigten.
+#=Windows 10 ou 11
+Windows 10 or 11
+Windows 10 u 11
+Windows 10 ou 11
+Windows 10 oder 11
+#=. O jogo é só para Windows: guarde este endereço e abra no seu PC.
+. The game is for Windows only: save this address and open it on your PC.
+. El juego es solo para Windows: guarda esta dirección y ábrela en tu PC.
+. Le jeu est seulement sur Windows : garde cette adresse et ouvre-la sur ton PC.
+. Das Spiel gibt es nur für Windows: Merk dir diese Adresse und öffne sie am PC.
+#=Baixar o instalador
+Download the installer
+Descargar el instalador
+Télécharger l'installeur
+Installer herunterladen
+#=Demo em breve
+Demo coming soon
+Demo muy pronto
+Démo bientôt disponible
+Demo kommt bald
+#=No jogo demora um pouco mais.
+It takes a bit longer in the game.
+En el juego tarda un poco más.
+Dans le jeu, c'est un peu plus long.
+Im Spiel dauert es etwas länger.
+#=Entendi
+Got it
+Entendido
+Compris
+Alles klar
+#=Aqui não tem cookie. 
+No cookies here. 
+Aquí no hay cookies. 
+Ici, pas de cookies. 
+Hier gibt es keine Cookies. 
+#=O site conta as visitas sem saber quem é você, e só guarda no seu navegador que você leu isto e, se você apoiar, a sua chave.
+The site counts visits without knowing who you are. The only things it keeps in your browser are that you've read this and, if you support the game, your key.
+El sitio cuenta las visitas sin saber quién eres, y solo guarda en tu navegador que leíste esto y, si apoyas, tu clave.
+Le site compte les visites sans savoir qui tu es. Il ne garde dans ton navigateur que le fait que tu as lu ceci et, si tu soutiens le jeu, ta clé.
+Die Seite zählt Besuche, ohne zu wissen, wer du bist. In deinem Browser merkt sie sich nur, dass du das gelesen hast, und deinen Schlüssel, falls du unterstützt.
+#=Ver os detalhes
+See the details (in Portuguese)
+Ver los detalles (en portugués)
+Voir les détails (en portugais)
+Details ansehen (auf Portugiesisch)
+#=Aviso sobre cookies
+Cookie notice
+Aviso sobre cookies
+Avis sur les cookies
+Cookie-Hinweis
+#=Responsável: {0}.
+Responsible: {0}.
+Responsable: {0}.
+Responsable : {0}.
+Verantwortlich: {0}.

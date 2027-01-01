@@ -1,9 +1,9 @@
 // Tudo o que muda no site sem mexer no desenho dele. Valores em reais.
 window.SITE = {
-  versao: '0.26.0',
+  versao: '0.27.0',
   // endereço do instalador, se ele estiver em outro lugar. Vazio: o site procura sozinho nas Releases, em v(versão)/Instalar-Varremundo-(versão).exe
   instalador: '',
-  tamanho: '136 MB',
+  tamanho: '137 MB',
 
   // Pix: use uma chave aleatória, criada só para isto. Vazia: a seção mostra que as doações ainda não abriram
   pix: { chave: 'f2ac8631-5b4d-41fd-acf6-d42ff7d51d4c', nome: 'Angelo Barreiros', cidade: 'BRASIL' },

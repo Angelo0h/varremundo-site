@@ -1,0 +1,530 @@
+#=Varremundo: jogo de limpar um planeta, demo grátis para PC
+Varremundo: a game about cleaning up a planet, free PC demo
+Varremundo: un juego sobre limpiar un planeta, demo gratis para PC
+Varremundo : un jeu où on nettoie une planète, démo gratuite sur PC
+Varremundo: ein Spiel über das Saubermachen eines Planeten, kostenlose PC-Demo
+#=Varra a fumaça, aspire o lixo e traga a vida de volta a um planeta abandonado. Jogo incremental brasileiro em 3D, com demo grátis de 15 áreas para Windows.
+Sweep the smog, vacuum the trash and bring an abandoned planet back to life. A 3D incremental game from Brazil, with a free 15-area demo for Windows, in English.
+Barre el humo, aspira la basura y devuelve la vida a un planeta abandonado. Juego incremental brasileño en 3D, con demo gratis de 15 zonas para Windows, en español.
+Balaie la fumée, aspire les déchets et ramène la vie sur une planète abandonnée. Un jeu incrémental brésilien en 3D, avec une démo gratuite de 15 zones sur Windows, en français.
+Feg den Rauch weg, saug den Müll auf und bring Leben auf einen verlassenen Planeten zurück. Ein 3D-Incremental-Game aus Brasilien, mit kostenloser Demo (15 Gebiete) für Windows, auf Deutsch.
+#=Varra a fumaça, aspire o lixo e traga a vida de volta a um planeta abandonado. Jogo incremental brasileiro em 3D, com demo grátis para Windows.
+Sweep the smog, vacuum the trash and bring an abandoned planet back to life. A 3D incremental game from Brazil, with a free demo for Windows.
+Barre el humo, aspira la basura y devuelve la vida a un planeta abandonado. Juego incremental brasileño en 3D, con demo gratis para Windows.
+Balaie la fumée, aspire les déchets et ramène la vie sur une planète abandonnée. Un jeu incrémental brésilien en 3D, avec une démo gratuite sur Windows.
+Feg den Rauch weg, saug den Müll auf und bring Leben auf einen verlassenen Planeten zurück. Ein 3D-Incremental-Game aus Brasilien, mit kostenloser Demo für Windows.
+#=Um jogo sobre voltar para casa e varrer o planeta inteiro. Demo grátis de 15 áreas para Windows.
+A game about going back home and sweeping the whole planet. Free 15-area demo for Windows.
+Un juego sobre volver a casa y barrer el planeta entero. Demo gratis de 15 zonas para Windows.
+Un jeu où on rentre à la maison pour balayer toute la planète. Démo gratuite de 15 zones sur Windows.
+Ein Spiel übers Heimkommen und darüber, einen ganzen Planeten zu fegen. Kostenlose Demo mit 15 Gebieten für Windows.
+#=Personagem voando em uma vassoura e varrendo as nuvens de fumaça de um planeta
+A character flying on a broom, sweeping the clouds of smog off a planet
+Un personaje vuela en una escoba y barre las nubes de humo de un planeta
+Un personnage vole sur un balai et chasse les nuages de fumée d'une planète
+Eine Figur fliegt auf einem Besen und fegt die Rauchwolken von einem Planeten
+#="Incremental","Simulação","Limpeza"
+"Incremental","Simulation","Cleaning"
+"Incremental","Simulación","Limpieza"
+"Incrémental","Simulation","Nettoyage"
+"Incremental","Simulation","Putzen"
+#=Trailer do Varremundo
+Varremundo trailer
+Tráiler de Varremundo
+Bande-annonce de Varremundo
+Varremundo-Trailer
+#=A nave pousa no sítio abandonado e a limpeza avança até o planeta inteiro florescer.
+The ship lands at the abandoned homestead and the cleaning spreads until the whole planet blooms.
+La nave aterriza en la finca abandonada y la limpieza avanza hasta que todo el planeta florece.
+Le vaisseau se pose à la ferme abandonnée et le nettoyage avance jusqu'à ce que toute la planète fleurisse.
+Das Schiff landet am verlassenen Hof, und es wird geputzt, bis der ganze Planet blüht.
+#=aria-label="Páginas"
+aria-label="Pages"
+aria-label="Páginas"
+aria-label="Pages"
+aria-label="Seiten"
+#=>O jogo</a>
+>The game</a>
+>El juego</a>
+>Le jeu</a>
+>Das Spiel</a>
+#=alt="">Apoiar</a>
+alt="">Support</a>
+alt="">Apoyar</a>
+alt="">Soutenir</a>
+alt="">Unterstützen</a>
+#=>Baixar</a>
+>Download</a>
+>Descargar</a>
+>Télécharger</a>
+>Laden</a>
+#=Sua avó deixou uma nave velha, um aspirador e o endereço de um planeta abandonado há sessenta anos. Alguém tem que arrumar.
+Your grandma left you an old ship, a vacuum and the address of a planet that's been abandoned for sixty years. Someone has to tidy it up.
+Tu abuela dejó una nave vieja, una aspiradora y la dirección de un planeta abandonado hace sesenta años. Alguien tiene que arreglarlo.
+Ta grand-mère a laissé un vieux vaisseau, un aspirateur et l'adresse d'une planète abandonnée depuis soixante ans. Il faut bien que quelqu'un range.
+Deine Oma hat dir ein altes Schiff, einen Sauger und die Adresse eines Planeten hinterlassen, der seit sechzig Jahren verlassen ist. Irgendwer muss da aufräumen.
+#=Baixar a demo grátis
+Download the free demo
+Descargar la demo gratis
+Télécharger la démo gratuite
+Kostenlose Demo laden
+#=Ver o jogo
+See the game
+Ver el juego
+Voir le jeu
+Das Spiel ansehen
+#=Jogo incremental de limpeza, para Windows. Feito por Ângelo Barreiros.
+An incremental cleaning game for Windows. Made by Ângelo Barreiros.
+Juego incremental de limpieza, para Windows. Hecho por Ângelo Barreiros.
+Un jeu incrémental de nettoyage, sur Windows. Fait par Ângelo Barreiros.
+Ein Incremental-Game übers Putzen, für Windows. Gemacht von Ângelo Barreiros.
+#=O planeta Vereda limpo, com serras, rios, uma cidade, cerejeiras e neve
+The planet Vereda all clean, with mountains, rivers, a town, cherry trees and snow
+El planeta Vereda limpio, con sierras, ríos, una ciudad, cerezos y nieve
+La planète Vereda toute propre, avec des montagnes, des rivières, une ville, des cerisiers et de la neige
+Der saubere Planet Vereda mit Bergen, Flüssen, einer Stadt, Kirschbäumen und Schnee
+#=Pode varrer.
+Go ahead, sweep.
+Puedes barrer.
+Vas-y, balaie.
+Feg ruhig los.
+#=Vereda limpa <b>
+Vereda clean <b>
+Vereda limpia <b>
+Vereda propre <b>
+Vereda sauber <b>
+#=Trailer do jogo, 67 segundos: a nave pousa no sítio abandonado, a limpeza avança até o planeta inteiro florescer, cavernas, carinho nos bichos e roupas. Tem música e legendas na imagem, sem falas.
+Game trailer, 67 seconds: the ship lands at the abandoned homestead, the cleaning spreads until the whole planet blooms, caves, petting animals and clothes. It has music and on-screen text in Portuguese, no speech.
+Tráiler del juego, 67 segundos: la nave aterriza en la finca abandonada, la limpieza avanza hasta que todo el planeta florece, cuevas, caricias a los animales y ropa. Tiene música y textos en portugués en la imagen, sin voces.
+Bande-annonce du jeu, 67 secondes : le vaisseau se pose à la ferme abandonnée, le nettoyage avance jusqu'à ce que toute la planète fleurisse, des grottes, des caresses aux animaux et des tenues. Il y a de la musique et des textes en portugais à l'image, sans voix.
+Trailer zum Spiel, 67 Sekunden: Das Schiff landet am verlassenen Hof, es wird geputzt, bis der ganze Planet blüht, dazu Höhlen, Tiere zum Streicheln und Kleidung. Mit Musik und portugiesischem Text im Bild, ohne Sprache.
+#=Ver o vídeo do jogo
+Watch the game video
+Ver el video del juego
+Voir la vidéo du jeu
+Das Video zum Spiel ansehen
+#=Cenas do jogo completo. A demo traz as 15 primeiras áreas.
+Scenes from the full game, with text in Portuguese. The demo has the first 15 areas.
+Escenas del juego completo, con textos en portugués. La demo trae las 15 primeras zonas.
+Scènes du jeu complet, avec des textes en portugais. La démo contient les 15 premières zones.
+Szenen aus dem vollen Spiel, mit portugiesischem Text. Die Demo enthält die ersten 15 Gebiete.
+#=Vó Lia, de poncho rosa e galocha amarela, acenando
+Grandma Lia, in a pink poncho and yellow rain boots, waving
+La abuela Lia, con poncho rosa y botas de lluvia amarillas, saludando
+Mamie Lia, en poncho rose et bottes de pluie jaunes, qui fait signe
+Oma Lia in rosa Poncho und gelben Gummistiefeln, sie winkt
+#=Bilhete da Vó Lia
+A note from Grandma Lia
+Nota de la abuela Lia
+Un mot de Mamie Lia
+Ein Zettel von Oma Lia
+#=Quando a gente foi embora de Vereda eu falei que alguém da família ia voltar para arrumar. Sobrou para você. A nave é velha mas é boa, só não força o trem de pouso. O aspirador está atrás da porta. Começa pelo quintal do sítio e depois vai abrindo para os vizinhos.
+When we left Vereda I said someone in the family would come back to tidy up. It fell to you. The ship is old but it's good, just go easy on the landing gear. The vacuum is behind the door. Start with the homestead's backyard, then work your way out to the neighbors.
+Cuando nos fuimos de Vereda yo dije que alguien de la familia iba a volver para arreglar. Te tocó a ti. La nave es vieja pero es buena, solo no le fuerces el tren de aterrizaje. La aspiradora está detrás de la puerta. Empieza por el patio de la finca y después ve abriendo hacia los vecinos.
+Quand on a quitté Vereda, j'ai dit que quelqu'un de la famille reviendrait tout remettre en ordre. C'est tombé sur toi. Le vaisseau est vieux mais il est bon, ne force pas juste sur le train d'atterrissage. L'aspirateur est derrière la porte. Commence par la cour de la ferme, et après, avance chez les voisins.
+Als wir Vereda verließen, habe ich gesagt, dass jemand aus der Familie zurückkommt und aufräumt. Nun ist es an dir hängen geblieben. Das Schiff ist alt, aber gut, nur das Fahrwerk nicht zu hart rannehmen. Der Sauger steht hinter der Tür. Fang mit dem Hof an, dann arbeite dich zu den Nachbarn vor.
+#=Foto antiga: duas pessoas dançando na rua
+Old photo: two people dancing in the street
+Foto antigua: dos personas bailando en la calle
+Vieille photo : deux personnes qui dansent dans la rue
+Altes Foto: zwei Menschen tanzen auf der Straße
+#=Duas pessoas dançando na rua, de madrugada, com o rádio em cima do capô.
+Two people dancing in the street before dawn, with the radio on the hood of a car.
+Dos personas bailando en la calle, de madrugada, con la radio sobre el capó.
+Deux personnes qui dansent dans la rue, avant l'aube, avec la radio sur le capot.
+Zwei Menschen tanzen früh am Morgen auf der Straße, das Radio steht auf der Motorhaube.
+#=Foto antiga: um senhor com suas galinhas
+Old photo: an old man with his hens
+Foto antigua: un señor con sus gallinas
+Vieille photo : un vieux monsieur et ses poules
+Altes Foto: ein alter Mann mit seinen Hühnern
+#=Atrás está escrito: são onze, ele insiste em doze.
+On the back it says: there are eleven, he insists on twelve.
+Atrás dice: son once, él insiste en doce.
+Au dos, c'est écrit : il y en a onze, il soutient que c'est douze.
+Hinten steht: Es sind elf, er besteht auf zwölf.
+#=Foto antiga: um carro com a mudança no teto
+Old photo: a car with everything they own on the roof
+Foto antigua: un auto con la mudanza en el techo
+Vieille photo : une voiture avec tout le déménagement sur le toit
+Altes Foto: ein Auto mit dem ganzen Umzug auf dem Dach
+#=O cacto foi junto.
+The cactus went along.
+El cactus también se fue.
+Le cactus est parti avec eux.
+Der Kaktus kam mit.
+#=Do primeiro saco de lixo ao planeta inteiro
+From the first trash bag to the whole planet
+De la primera bolsa de basura al planeta entero
+Du premier sac-poubelle à la planète entière
+Vom ersten Müllsack bis zum ganzen Planeten
+#=O mesmo sítio limpo, com rio, cachoeira, grama e gente
+The same homestead all clean, with a river, a waterfall, grass and people
+La misma finca limpia, con río, cascada, pasto y gente
+La même ferme toute propre, avec une rivière, une cascade, de l'herbe et des gens
+Derselbe Hof, sauber, mit Fluss, Wasserfall, Gras und Leuten
+#=O sítio da Vó Lia no começo, coberto de lixo, óleo e fumaça
+Grandma Lia's homestead at the start, covered in trash, oil and smog
+La finca de la abuela Lia al comienzo, cubierta de basura, aceite y humo
+La ferme de Mamie Lia au début, couverte de déchets, d'huile et de fumée
+Oma Lias Hof am Anfang, voller Müll, Öl und Rauch
+#=Comparar o sítio sujo e limpo
+Compare the dirty and the clean homestead
+Comparar la finca sucia y la limpia
+Comparer la ferme sale et la ferme propre
+Den schmutzigen und den sauberen Hof vergleichen
+#=Primeiro dia
+Day one
+Primer día
+Premier jour
+Erster Tag
+#=Muito lixo depois
+A lot of trash later
+Mucha basura después
+Beaucoup de déchets plus tard
+Viel Müll später
+#=<b>Você aspira.</b> Garrafa, pneu, mancha de óleo, entulho. O que sai do chão não volta mais.
+<b>You vacuum.</b> Bottles, tires, oil stains, rubble. What leaves the ground never comes back.
+<b>Aspiras.</b> Botellas, neumáticos, manchas de aceite, escombros. Lo que sale del suelo no vuelve más.
+<b>Tu aspires.</b> Bouteilles, pneus, taches d'huile, gravats. Ce qui quitte le sol ne revient plus.
+<b>Du saugst.</b> Flaschen, Reifen, Ölflecken, Schutt. Was vom Boden weg ist, kommt nicht wieder.
+#=<b>Vende na nave.</b> Compra lavadora, maçarico, drones e mais de cem melhorias em uma árvore só.
+<b>You sell at the ship.</b> Buy a washer, a blowtorch, drones and over a hundred upgrades, all in one skill tree.
+<b>Vendes en la nave.</b> Compras hidrolavadora, soplete, drones y más de cien mejoras en un solo árbol.
+<b>Tu vends au vaisseau.</b> Tu achètes une laveuse, un chalumeau, des drones et plus de cent améliorations dans un seul arbre.
+<b>Du verkaufst am Schiff.</b> Und kaufst Schrubber, Schweißbrenner, Drohnen und über hundert Verbesserungen in einem einzigen Baum.
+#=<b>Liga o ar do vizinho.</b> Cada purificador abre mais um pedaço do mapa, até fechar a volta no planeta.
+<b>You turn on the neighbor's air.</b> Each purifier opens one more piece of the map, until you've gone all the way around the planet.
+<b>Enciendes el aire del vecino.</b> Cada purificador abre otro pedazo del mapa, hasta dar la vuelta al planeta.
+<b>Tu rallumes l'air du voisin.</b> Chaque purificateur ouvre un nouveau bout de carte, jusqu'à faire le tour de la planète.
+<b>Du schaltest den Nachbarn die Luft an.</b> Jeder Luftreiniger öffnet ein weiteres Stück Karte, bis du einmal um den Planeten bist.
+#=<b>E as pessoas voltam.</b> Com mala, cachorro, pedido de favor e lembrança de como era antes.
+<b>And people come back.</b> With suitcases, dogs, favors to ask and memories of how it used to be.
+<b>Y la gente vuelve.</b> Con maletas, perro, favores que pedir y recuerdos de cómo era antes.
+<b>Et les gens reviennent.</b> Avec leurs valises, leur chien, des services à demander et des souvenirs d'avant.
+<b>Und die Leute kommen zurück.</b> Mit Koffer, Hund, kleinen Bitten und Erinnerungen an früher.
+#=A Fazenda das Bobinas pela metade: a parte suja cinza e quadriculada, a parte limpa verde e florida
+A farm halfway through: the dirty part gray and blocky, the clean part green and full of flowers
+Una granja a medio limpiar: la parte sucia gris y cuadriculada, la parte limpia verde y con flores
+Une ferme à moitié nettoyée : la partie sale grise et en pixels, la partie propre verte et fleurie
+Eine Farm, halb geputzt: der schmutzige Teil grau und pixelig, der saubere grün und voller Blumen
+#=A árvore de habilidades, com aspirador, radar, drones e outros ramos
+The skill tree, with vacuum, radar, drones and other branches
+El árbol de habilidades, con aspiradora, radar, drones y otras ramas
+L'arbre de compétences, avec l'aspirateur, le radar, les drones et d'autres branches
+Der Fähigkeitenbaum mit Sauger, Radar, Drohnen und weiteren Ästen
+#=O modo câmera, com o personagem abraçado em uma capivara
+Camera mode, with the character hugging a capybara
+El modo cámara, con el personaje abrazando a un carpincho
+Le mode photo, avec le personnage qui enlace un capybara
+Der Kameramodus: die Figur umarmt ein Capybara
+#=O jogo completo tem <b>150</b> áreas para limpar, <b>27</b> cavernas escondidas e <b>9</b> belezas naturais. Ele roda inteiro sem internet.
+The full game has <b>150</b> areas to clean, <b>27</b> hidden caves and <b>9</b> natural wonders. All of it runs offline.
+El juego completo tiene <b>150</b> zonas para limpiar, <b>27</b> cuevas escondidas y <b>9</b> bellezas naturales. Funciona entero sin internet.
+Le jeu complet a <b>150</b> zones à nettoyer, <b>27</b> grottes cachées et <b>9</b> merveilles naturelles. Il tourne entièrement hors ligne.
+Das volle Spiel hat <b>150</b> Gebiete zum Putzen, <b>27</b> versteckte Höhlen und <b>9</b> Naturwunder. Es läuft komplett ohne Internet.
+#=O que tem embaixo da sujeira
+What's under all that dirt
+Lo que hay debajo de la suciedad
+Ce qu'il y a sous la saleté
+Was unter dem Dreck steckt
+#=Cada lugar destes começa coberto de fumaça. Quem lembra de como era é a Vó Lia.
+Each of these places starts out covered in smog. Grandma Lia is the one who remembers how they were.
+Cada uno de estos lugares empieza cubierto de humo. Quien recuerda cómo eran es la abuela Lia.
+Chacun de ces endroits commence sous la fumée. Celle qui se souvient de comment c'était, c'est Mamie Lia.
+Jeder dieser Orte liegt am Anfang im Rauch. Wie es früher war, weiß noch Oma Lia.
+#=Ajude o Varremundo a chegar na Steam
+Help Varremundo get to Steam
+Ayuda a Varremundo a llegar a Steam
+Aide Varremundo à arriver sur Steam
+Hilf Varremundo auf Steam
+#=Este é o meu primeiro jogo. A demo é grátis, e o jogo completo vai custar R$ 14,99 no lançamento. Quem apoia com R$ 15 ou mais já garante a sua cópia. O dinheiro paga primeiro a entrada na Steam, e depois cada meta coloca uma coisa nova no jogo, para todo mundo.
+This is my first game. The demo is free, and the full game will cost R$ 14.99 (Brazilian reais) at launch. Anyone who chips in R$ 15 or more already gets a copy. The money first pays for getting on Steam, and then each goal adds something new to the game, for everyone.
+Este es mi primer juego. La demo es gratis, y el juego completo va a costar R$ 14,99 (reales brasileños) en el lanzamiento. Quien apoya con R$ 15 o más ya asegura su copia. El dinero paga primero la entrada a Steam, y después cada meta suma algo nuevo al juego, para todo el mundo.
+C'est mon premier jeu. La démo est gratuite, et le jeu complet coûtera 14,99 R$ (réaux brésiliens) à sa sortie. Un soutien de 15 R$ ou plus garantit déjà une copie. L'argent paie d'abord l'entrée sur Steam, puis chaque objectif ajoute quelque chose au jeu, pour tout le monde.
+Das ist mein erstes Spiel. Die Demo ist kostenlos, das volle Spiel wird zum Start 14,99 R$ (brasilianische Real) kosten. Wer mit 15 R$ oder mehr unterstützt, hat seine Kopie schon sicher. Das Geld bezahlt zuerst den Platz auf Steam, danach bringt jedes Ziel etwas Neues ins Spiel, für alle.
+#=>As metas<
+>The goals<
+>Las metas<
+>Les objectifs<
+>Die Ziele<
+#=Todos os apoios somam no mesmo total, e ele vai limpando este caminho. Toque em uma meta para ver o que ela coloca no jogo.
+Every contribution goes into the same total, and it cleans this path as it grows. Tap a goal to see what it adds to the game.
+Todos los apoyos suman al mismo total, que va limpiando este camino. Toca una meta para ver qué le suma al juego.
+Tous les soutiens s'additionnent dans le même total, qui nettoie peu à peu ce chemin. Touche un objectif pour voir ce qu'il ajoute au jeu.
+Alles fließt in dieselbe Summe, und die putzt nach und nach diesen Weg. Tipp auf ein Ziel, um zu sehen, was es ins Spiel bringt.
+#=Para onde vai o dinheiro
+Where the money goes
+Adónde va el dinero
+Où va l'argent
+Wohin das Geld geht
+#=Todo apoio volta para o Varremundo. Primeiro vem a taxa da Steam. Depois, além das metas, a arrecadação também vai para contratar profissionais humanos, como artistas, animadores e músicos, para o jogo não parar de melhorar. Quanto mais ela crescer, mais gente dá para chamar.
+Everything goes back into Varremundo. First comes the Steam fee. After that, besides the goals, the money also goes to hiring human professionals, such as artists, animators and musicians, so the game keeps getting better. The more it grows, the more people I can bring in.
+Todo apoyo vuelve a Varremundo. Primero viene la tarifa de Steam. Después, además de las metas, lo recaudado también va para contratar a profesionales humanos, como artistas, animadores y músicos, para que el juego no deje de mejorar. Cuanto más crezca, a más gente se puede llamar.
+Chaque soutien revient à Varremundo. D'abord, les frais de Steam. Ensuite, en plus des objectifs, l'argent sert aussi à engager des professionnels humains, artistes, animateurs ou musiciens, pour que le jeu continue de s'améliorer. Plus la somme grandit, plus je peux faire appel à du monde.
+Alles fließt zurück in Varremundo. Zuerst kommt die Steam-Gebühr. Danach geht das Geld neben den Zielen auch an menschliche Profis, etwa aus Grafik, Animation und Musik, damit das Spiel immer besser wird. Je mehr zusammenkommt, desto mehr Leute kann ich dazuholen.
+#=O que você recebe
+What you get
+Lo que recibes
+Ce que tu reçois
+Was du bekommst
+#=<p class="lead">Escolha um valor. Nenhuma recompensa deixa o jogo mais fácil. As roupas daqui não vão ser vendidas depois: o Varremundo não vai ter loja dentro dele.</p>
+<p class="lead"><b>Support only works in Brazil for now.</b> It uses Pix, which needs a Brazilian bank account. From anywhere else, playing the demo and telling a friend about it is already a big help.</p><p class="lead">No reward makes the game easier. The clothes here won't be sold later: Varremundo won't have a store inside it.</p>
+<p class="lead"><b>Por ahora, el apoyo solo funciona en Brasil.</b> Usa Pix, que necesita una cuenta bancaria brasileña. Desde cualquier otro lugar, jugar la demo y contarle a alguien ya ayuda mucho.</p><p class="lead">Ninguna recompensa hace el juego más fácil. La ropa de aquí no se va a vender después: Varremundo no va a tener tienda adentro.</p>
+<p class="lead"><b>Pour l'instant, le soutien ne marche qu'au Brésil.</b> Il passe par Pix, qui demande un compte bancaire brésilien. D'ailleurs, jouer à la démo et en parler autour de toi, c'est déjà une grande aide.</p><p class="lead">Aucune récompense ne rend le jeu plus facile. Les tenues d'ici ne seront pas vendues plus tard : il n'y aura pas de boutique dans Varremundo.</p>
+<p class="lead"><b>Unterstützen geht im Moment nur in Brasilien.</b> Es läuft über Pix, und dafür braucht man ein brasilianisches Bankkonto. Von überall sonst hilft es schon sehr, die Demo zu spielen und jemandem davon zu erzählen.</p><p class="lead">Keine Belohnung macht das Spiel leichter. Die Kleidung von hier wird später nicht verkauft: In Varremundo wird es keinen Shop geben.</p>
+#=Valores de apoio
+Support amounts
+Montos de apoyo
+Montants de soutien
+Beträge
+#=<h2>Baixar a demo</h2>
+<h2>Download the demo</h2>
+<h2>Descargar la demo</h2>
+<h2>Télécharger la démo</h2>
+<h2>Demo herunterladen</h2>
+#=Baixar na Microsoft Store
+Get it from Microsoft Store
+Descargar en Microsoft Store
+Obtenir sur le Microsoft Store
+Im Microsoft Store laden
+#=Conferida pela Microsoft. Instala sem aviso e se atualiza sozinha.
+Checked by Microsoft. Installs with no warnings and updates itself.
+Revisada por Microsoft. Se instala sin avisos y se actualiza sola.
+Vérifiée par Microsoft. S'installe sans avertissement et se met à jour toute seule.
+Von Microsoft geprüft. Installiert ohne Warnung und aktualisiert sich selbst.
+#=Baixar o instalador
+Download the installer
+Descargar el instalador
+Télécharger l'installeur
+Installer herunterladen
+#=O mesmo instalador também está no <a
+The same installer is also on <a
+El mismo instalador también está en <a
+Le même installeur est aussi sur <a
+Derselbe Installer liegt auch auf <a
+#=Dá para confiar?
+Can I trust it?
+¿Se puede confiar?
+Est-ce que c'est fiable ?
+Kann ich dem trauen?
+#=Desconfiar de um .exe desconhecido é o certo. Então, antes de baixar:
+You're right to be wary of an unknown .exe. So, before you download:
+Desconfiar de un .exe desconocido es lo correcto. Entonces, antes de descargar:
+Se méfier d'un .exe inconnu, c'est normal. Alors, avant de télécharger :
+Einer unbekannten .exe zu misstrauen ist richtig. Deshalb vor dem Herunterladen:
+#=<b>Está na loja da Microsoft.</b> A demo passou pela análise deles antes de entrar na <a
+<b>It's on Microsoft's store.</b> The demo went through their review before it got into the <a
+<b>Está en la tienda de Microsoft.</b> La demo pasó por su revisión antes de entrar en la <a
+<b>Elle est sur la boutique de Microsoft.</b> La démo est passée par leur vérification avant d'entrer sur le <a
+<b>Sie steht im Store von Microsoft.</b> Die Demo wurde dort geprüft, bevor sie in den <a
+#=noopener">Microsoft Store</a>.</li>
+noopener">Microsoft Store</a>.</li>
+noopener">Microsoft Store</a>.</li>
+noopener">Microsoft Store</a>.</li>
+noopener">Microsoft Store</a> kam.</li>
+#=<b>Tem gente por trás.</b> Eu sou o Ângelo, e este é o meu primeiro jogo. Me chame no <a data-discord>Discord</a>, que eu respondo.
+<b>There's a person behind it.</b> I'm Ângelo, and this is my first game. Message me on <a data-discord>Discord</a> and I'll answer.
+<b>Hay alguien detrás.</b> Soy Ângelo, y este es mi primer juego. Escríbeme en <a data-discord>Discord</a> y te respondo.
+<b>Il y a quelqu'un derrière.</b> Je suis Ângelo, et c'est mon premier jeu. Écris-moi sur <a data-discord>Discord</a>, je réponds.
+<b>Dahinter steckt ein Mensch.</b> Ich bin Ângelo, und das ist mein erstes Spiel. Schreib mir auf <a data-discord>Discord</a>, ich antworte.
+#=<b>Veja o jogo rodando</b> no <a href="https://www.youtube.com/watch?v=qP8IjGa5ZTQ" target="_blank" rel="noopener">trailer do YouTube</a>.
+<b>See the game running</b> in the <a href="https://www.youtube.com/watch?v=qP8IjGa5ZTQ" target="_blank" rel="noopener">YouTube trailer</a>.
+<b>Mira el juego en marcha</b> en el <a href="https://www.youtube.com/watch?v=qP8IjGa5ZTQ" target="_blank" rel="noopener">tráiler de YouTube</a>.
+<b>Regarde le jeu tourner</b> dans la <a href="https://www.youtube.com/watch?v=qP8IjGa5ZTQ" target="_blank" rel="noopener">bande-annonce sur YouTube</a>.
+<b>Sieh dir das Spiel an,</b> im <a href="https://www.youtube.com/watch?v=qP8IjGa5ZTQ" target="_blank" rel="noopener">Trailer auf YouTube</a>.
+#=<b>Ele não pede nada.</b> Nem senha de administrador, nem cadastro, nem internet para jogar. Também não tem anúncio.
+<b>It asks for nothing.</b> No administrator password, no sign-up, no internet to play. No ads either.
+<b>No pide nada.</b> Ni contraseña de administrador, ni registro, ni internet para jugar. Tampoco tiene anuncios.
+<b>Il ne demande rien.</b> Ni mot de passe administrateur, ni inscription, ni internet pour jouer. Et pas de pub non plus.
+<b>Es will nichts von dir.</b> Kein Administratorpasswort, keine Anmeldung, kein Internet zum Spielen. Werbung gibt es auch keine.
+#=<b>Sai fácil.</b> Desinstala pelo Windows, como qualquer programa.
+<b>It leaves easily.</b> Uninstall it from Windows, like any program.
+<b>Se quita fácil.</b> Se desinstala desde Windows, como cualquier programa.
+<b>Il s'enlève facilement.</b> Il se désinstalle depuis Windows, comme n'importe quel programme.
+<b>Du wirst es leicht wieder los.</b> Es lässt sich in Windows deinstallieren wie jedes Programm.
+#=O instalador pode mostrar um aviso
+The installer may show a warning
+El instalador puede mostrar un aviso
+L'installeur peut afficher un avertissement
+Der Installer zeigt vielleicht eine Warnung
+#=O Windows avisa em todo programa novo sem certificado pago. Não quer dizer que achou vírus. Pela Microsoft Store, o aviso não aparece.
+Windows warns about every new program without a paid certificate. It doesn't mean it found a virus. From the Microsoft Store, the warning doesn't show up.
+Windows avisa con todo programa nuevo sin certificado pago. No quiere decir que encontró un virus. Desde la Microsoft Store, el aviso no aparece.
+Windows prévient pour tout nouveau programme sans certificat payant. Ça ne veut pas dire qu'il a trouvé un virus. Par le Microsoft Store, l'avertissement n'apparaît pas.
+Windows warnt bei jedem neuen Programm ohne bezahltes Zertifikat. Das heißt nicht, dass ein Virus gefunden wurde. Über den Microsoft Store kommt die Warnung nicht.
+#=Clique em <b>Mais informações</b>.
+Click <b>More info</b>.
+Haz clic en <b>Más información</b>.
+Clique sur <b>Informations complémentaires</b>.
+Klick auf <b>Weitere Informationen</b>.
+#=Clique em <b>Executar assim mesmo</b>.
+Click <b>Run anyway</b>.
+Haz clic en <b>Ejecutar de todas formas</b>.
+Clique sur <b>Exécuter quand même</b>.
+Klick auf <b>Trotzdem ausführen</b>.
+#=Siga o instalador.
+Follow the installer.
+Sigue el instalador.
+Suis l'installeur.
+Folge dem Installer.
+#=O que tem na demo
+What's in the demo
+Qué trae la demo
+Ce qu'il y a dans la démo
+Was in der Demo steckt
+#=As quinze primeiras áreas de Vereda, com cachoeira, farol, cânion e quatro cavernas. Tem doze missões, a volta da Vó Lia e um modo câmera para posar com os bichos. É grátis, não pede cadastro nem chave, e o que você limpar continua no jogo completo.
+The first fifteen areas of Vereda, with a waterfall, a lighthouse, a canyon and four caves. There are twelve missions, Grandma Lia's return and a camera mode for posing with the animals. It's free, asks for no sign-up or key, and whatever you clean carries over to the full game.
+Las quince primeras zonas de Vereda, con cascada, faro, cañón y cuatro cuevas. Hay doce misiones, la vuelta de la abuela Lia y un modo cámara para posar con los animales. Es gratis, no pide registro ni clave, y lo que limpies sigue en el juego completo.
+Les quinze premières zones de Vereda, avec une cascade, un phare, un canyon et quatre grottes. Il y a douze missions, le retour de Mamie Lia et un mode photo pour poser avec les animaux. C'est gratuit, sans inscription ni clé, et ce que tu nettoies est gardé dans le jeu complet.
+Die ersten fünfzehn Gebiete von Vereda, mit Wasserfall, Leuchtturm, Schlucht und vier Höhlen. Es gibt zwölf Aufträge, Oma Lias Rückkehr und einen Kameramodus für Fotos mit den Tieren. Sie ist kostenlos, ohne Anmeldung und ohne Schlüssel, und was du putzt, bleibt dir im vollen Spiel erhalten.
+#=Dá para jogar em português, inglês, espanhol, francês e alemão.
+You can play in English, Portuguese, Spanish, French and German. The translations were made with the help of AI, so if something sounds off, tell me.
+Se puede jugar en español, portugués, inglés, francés y alemán. Las traducciones se hicieron con ayuda de IA, así que si algo suena raro, avísame.
+On peut jouer en français, portugais, anglais, espagnol et allemand. Les traductions ont été faites avec l'aide de l'IA, alors si quelque chose sonne faux, dis-le-moi.
+Spielen kannst du auf Deutsch, Portugiesisch, Englisch, Spanisch und Französisch. Die Übersetzungen entstanden mit Hilfe von KI. Wenn etwas komisch klingt, sag mir Bescheid.
+#=Ela ainda é uma beta, então vai ter coisa torta. Se algo quebrar, use o botão <b>Reportar bug</b>, nos Ajustes do jogo, ou conte no <a data-discord>Discord</a>. Quem joga agora ganha duas peças de roupa que não voltam mais.
+It's still a beta, so some things will be wonky. If something breaks, use the <b>Report a bug</b> button in the game's Settings, or tell me on <a data-discord>Discord</a>. Anyone who plays now gets two pieces of clothing that won't come back.
+Todavía es una beta, así que habrá cosas torcidas. Si algo se rompe, usa el botón <b>Reportar error</b>, en los Ajustes del juego, o cuéntalo en <a data-discord>Discord</a>. Quien juega ahora gana dos prendas que no vuelven más.
+C'est encore une bêta, donc il y aura des trucs de travers. Si quelque chose casse, utilise le bouton <b>Signaler un bug</b>, dans les Réglages du jeu, ou raconte-le sur <a data-discord>Discord</a>. Jouer maintenant donne deux pièces de tenue qui ne reviendront pas.
+Es ist noch eine Beta, also ist manches schief. Wenn etwas kaputtgeht, nimm den Knopf <b>Fehler melden</b> in den Einstellungen des Spiels oder erzähl es auf <a data-discord>Discord</a>. Wer jetzt spielt, bekommt zwei Kleidungsstücke, die nicht wiederkommen.
+#=O que o seu PC precisa ter
+What your PC needs
+Lo que necesita tu PC
+Ce qu'il faut à ton PC
+Was dein PC braucht
+#=>Mínimo<
+>Minimum<
+>Mínimo<
+>Minimum<
+>Minimum<
+#=>Recomendado<
+>Recommended<
+>Recomendado<
+>Recommandé<
+>Empfohlen<
+#=Para jogar em
+To play at
+Para jugar en
+Pour jouer en
+Zum Spielen in
+#=Qualidade Baixa, em HD
+Low quality, in HD
+Calidad Baja, en HD
+Qualité Basse, en HD
+Niedriger Qualität, in HD
+#=Qualidade Alta, em Full HD
+High quality, in Full HD
+Calidad Alta, en Full HD
+Qualité Haute, en Full HD
+Hoher Qualität, in Full HD
+#=>Sistema<
+>System<
+>Sistema<
+>Système<
+>System<
+#=Windows 10 de 64 bits
+64-bit Windows 10
+Windows 10 de 64 bits
+Windows 10 64 bits
+Windows 10, 64 Bit
+#=>Processador<
+>Processor<
+>Procesador<
+>Processeur<
+>Prozessor<
+#=i5-8250U ou AMD
+i5-8250U or AMD
+i5-8250U o AMD
+i5-8250U ou AMD
+i5-8250U oder AMD
+#=i5-10400 ou AMD
+i5-10400 or AMD
+i5-10400 o AMD
+i5-10400 ou AMD
+i5-10400 oder AMD
+#=>Memória<
+>Memory<
+>Memoria<
+>Mémoire<
+>RAM<
+#=>Placa de vídeo<
+>Graphics card<
+>Tarjeta de video<
+>Carte graphique<
+>Grafikkarte<
+#=Radeon RX 550 ou Intel Iris Xe
+Radeon RX 550 or Intel Iris Xe
+Radeon RX 550 o Intel Iris Xe
+Radeon RX 550 ou Intel Iris Xe
+Radeon RX 550 oder Intel Iris Xe
+#=GeForce GTX 1650 ou Radeon RX 570, com 4 GB
+GeForce GTX 1650 or Radeon RX 570, with 4 GB
+GeForce GTX 1650 o Radeon RX 570, con 4 GB
+GeForce GTX 1650 ou Radeon RX 570, avec 4 Go
+GeForce GTX 1650 oder Radeon RX 570, mit 4 GB
+#=>Espaço em disco<
+>Disk space<
+>Espacio en disco<
+>Espace disque<
+>Platz<
+#=400 MB, de preferência em SSD
+400 MB, ideally on an SSD
+400 MB, de preferencia en SSD
+400 Mo, de préférence sur SSD
+400 MB, am besten auf einer SSD
+#=<tr><th scope="row">Controles</th><td>Teclado e mouse</td><td>Teclado e mouse</td></tr>
+<tr><th scope="row">Controls</th><td>Keyboard and mouse</td><td>Keyboard and mouse</td></tr>
+<tr><th scope="row">Controles</th><td>Teclado y mouse</td><td>Teclado y mouse</td></tr>
+<tr><th scope="row">Contrôles</th><td>Clavier et souris</td><td>Clavier et souris</td></tr>
+<tr><th scope="row">Steuerung</th><td>Tastatur und Maus</td><td>Tastatur und Maus</td></tr>
+#=São estimativas, feitas pelo peso das cenas mais cheias do jogo. A demo serve também para acertar esta lista.
+These are estimates, based on how heavy the busiest scenes in the game are. The demo is also here to get this list right.
+Son estimaciones, hechas según el peso de las escenas más cargadas del juego. La demo también sirve para afinar esta lista.
+Ce sont des estimations, d'après le poids des scènes les plus chargées du jeu. La démo sert aussi à corriger cette liste.
+Das sind Schätzungen nach den vollsten Szenen im Spiel. Die Demo hilft auch dabei, diese Liste zu verbessern.
+#=Entrar no Discord do Varremundo
+Join the Varremundo Discord
+Entrar al Discord de Varremundo
+Rejoindre le Discord de Varremundo
+Zum Varremundo-Discord
+#=Entrar no Discord
+Join the Discord
+Entrar al Discord
+Rejoindre le Discord
+Zum Discord
+#=Criado por <b>Ângelo Barreiros</b>. Valeu por passar aqui.
+Created by <b>Ângelo Barreiros</b>. Thanks for stopping by.
+Creado por <b>Ângelo Barreiros</b>. Gracias por pasar por aquí.
+Créé par <b>Ângelo Barreiros</b>. Merci d'être passé par ici.
+Gemacht von <b>Ângelo Barreiros</b>. Danke fürs Vorbeischauen.
+#=O código, os modelos 3D e os textos foram feitos com ajuda de inteligência artificial, com direção minha. Trilha sonora de Komiku, em domínio público. <a href="creditos.html">Todos os créditos e licenças</a>
+The code, the 3D models and the texts were made with the help of artificial intelligence, under my direction. Soundtrack by Komiku, in the public domain. <a href="creditos.html">All credits and licenses (in Portuguese)</a>
+El código, los modelos 3D y los textos se hicieron con ayuda de inteligencia artificial, bajo mi dirección. Banda sonora de Komiku, en dominio público. <a href="creditos.html">Todos los créditos y licencias (en portugués)</a>
+Le code, les modèles 3D et les textes ont été faits avec l'aide de l'intelligence artificielle, sous ma direction. Bande-son de Komiku, dans le domaine public. <a href="creditos.html">Tous les crédits et licences (en portugais)</a>
+Code, 3D-Modelle und Texte entstanden mit Hilfe von künstlicher Intelligenz, unter meiner Leitung. Soundtrack von Komiku, gemeinfrei. <a href="creditos.html">Alle Credits und Lizenzen (auf Portugiesisch)</a>
+#=Página no itch.io
+itch.io page
+Página en itch.io
+Page itch.io
+Seite auf itch.io
+#=Trailer no YouTube
+YouTube trailer
+Tráiler en YouTube
+Bande-annonce sur YouTube
+Trailer auf YouTube
+#=Termos de uso
+Terms of use (in Portuguese)
+Términos de uso (en portugués)
+Conditions d'utilisation (en portugais)
+Nutzungsbedingungen (auf Portugiesisch)
+#=Privacidade e cookies
+Privacy and cookies (in Portuguese)
+Privacidad y cookies (en portugués)
+Confidentialité et cookies (en portugais)
+Datenschutz und Cookies (auf Portugiesisch)
+#=Regras do apoio e reembolso
+Support and refund rules (in Portuguese)
+Reglas de apoyo y reembolso (en portugués)
+Règles de soutien et remboursement (en portugais)
+Regeln für Unterstützung und Erstattung (auf Portugiesisch)
